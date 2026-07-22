@@ -7,6 +7,7 @@ import PrivacyBanner from '@/components/PrivacyBanner';
 import MappingConfirmation from '@/components/MappingConfirmation';
 import ParseDiagnostics from '@/components/ParseDiagnostics';
 import { parseWorkbookFile, autoDetect, buildParsedRows } from '@/lib/xlsxParser';
+import { processProtocolFile, toProfessionalPreviewRows } from '@/lib/protocolImportEngine';
 import WorkflowStepper from '@/components/WorkflowStepper';
 
 export default function FileUpload() {
@@ -51,6 +52,34 @@ export default function FileUpload() {
     setParsing(true);
 
     try {
+      // All upload surfaces first pass through the shared canonical engine.
+      // It uses stable column indices, so blank/duplicate/broken headers do not
+      // cause the selected mapping to be lost between screens.
+      try {
+        const canonical = await processProtocolFile(f);
+        if (canonical.quality.canImport) {
+          setParsing(false);
+          navigate(`/assessments/${id}/preview`, {
+            state: {
+              parsedRows: toProfessionalPreviewRows(canonical),
+              filename: f.name,
+              sourceType: f.name.toLowerCase().endsWith('.csv') ? 'CSV' : 'Excel',
+              detectedColumns: canonical.detectedColumns,
+              sheetName: canonical.sheetName,
+              headerRowNumber: canonical.headerRowNumber,
+              sequential: false,
+              ignoredColumns: [],
+              autoDetected: true,
+              importQuality: canonical.quality,
+              parserVersion: canonical.parser_version,
+            },
+          });
+          return;
+        }
+      } catch {
+        // Ambiguous files continue to the explicit mapping UI below.
+      }
+
       const sheets = await parseWorkbookFile(f);
 
       if (!sheets || sheets.length === 0) {

@@ -35,8 +35,8 @@ export default function ManualColumnMapping({ parseResult, onReparse }) {
   };
 
   const handleApply = async () => {
-    if (!mapping.item_number || mapping.item_number < 0) return;
-    if (!mapping.response_text || mapping.response_text < 0) return;
+    if (mapping.item_number == null || mapping.item_number < 0) return;
+    if (mapping.response_text == null || mapping.response_text < 0) return;
     setApplying(true);
     try {
       const result = reparseWithManualMapping(headerRow, dataRows, mapping);
@@ -85,7 +85,7 @@ export default function ManualColumnMapping({ parseResult, onReparse }) {
         <Button
           size="sm"
           onClick={handleApply}
-          disabled={applying || !mapping.item_number || !mapping.response_text}
+          disabled={applying || mapping.item_number == null || mapping.response_text == null}
           className="gap-1.5"
         >
           {applying ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <Check className="w-3.5 h-3.5" />}

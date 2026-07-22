@@ -14,7 +14,7 @@ import {
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { base44 } from '@/api/base44Client';
-import { parseLearningFile } from '@/lib/learningProtocolParser';
+import { processProtocolFile } from '@/lib/protocolImportEngine';
 import LearningUploadDebug from '@/components/learning/LearningUploadDebug';
 import ManualColumnMapping from '@/components/learning/ManualColumnMapping';
 
@@ -98,7 +98,7 @@ export default function LearningProtocolUpload() {
     setDebugInfo({ fileName: f.name, fileType: f.type, fileSize: f.size, ext });
 
     try {
-      const result = await parseLearningFile(f);
+      const result = await processProtocolFile(f);
       setParseResult(result);
     } catch (err) {
       setParseError(err.message || 'שגיאה בפענוח הקובץ');
