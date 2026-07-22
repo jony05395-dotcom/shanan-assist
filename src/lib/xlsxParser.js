@@ -148,6 +148,50 @@ export function inferColumns(headerRow) {
   return { itemCol, responseCol, obsCol, timeCol, ignoredCols };
 }
 
+// Some exported workbooks contain a broken formula/error in the item-number
+// header (for example "#NAME?") while a neighbouring sentence-stem column is
+// labelled "item"/"פריט". In that case header aliases alone select the wrong
+// column. Prefer the column whose values actually look like unique item
+// numbers in the supported 1-65 range.
+function itemNumberColumnScore(matrix, headerRowIdx, columnIdx) {
+  const values = matrix
+    .slice(headerRowIdx + 1)
+    .map(row => String(row[columnIdx] ?? '').trim())
+    .filter(Boolean);
+
+  if (values.length === 0) return 0;
+  const valid = values
+    .map(Number)
+    .filter(value => Number.isInteger(value) && value >= 1 && value <= 65);
+  if (valid.length === 0) return 0;
+
+  const validRatio = valid.length / values.length;
+  const uniqueRatio = new Set(valid).size / valid.length;
+  const coverage = Math.min(valid.length / 40, 1);
+  return validRatio * 0.65 + uniqueRatio * 0.25 + coverage * 0.1;
+}
+
+export function inferItemNumberColumn(matrix, headerRowIdx, currentItemCol) {
+  const headerRow = matrix[headerRowIdx] || [];
+  const currentIdx = currentItemCol == null ? -1 : headerRow.indexOf(currentItemCol);
+  const currentScore = currentIdx >= 0
+    ? itemNumberColumnScore(matrix, headerRowIdx, currentIdx)
+    : 0;
+
+  let bestIdx = currentIdx;
+  let bestScore = currentScore;
+  headerRow.forEach((_header, idx) => {
+    const score = itemNumberColumnScore(matrix, headerRowIdx, idx);
+    if (score > bestScore) {
+      bestIdx = idx;
+      bestScore = score;
+    }
+  });
+
+  // Require strong evidence before overriding a header-based match.
+  return bestIdx >= 0 && bestScore >= 0.85 ? headerRow[bestIdx] : currentItemCol;
+}
+
 // ─── Build parsed rows from matrix + column assignments ───────────────────────
 
 export function buildParsedRows(matrix, headerRowIdx, itemCol, responseCol, obsCol, timeCol) {
@@ -215,6 +259,7 @@ export function autoDetect(sheets) {
   const { headerRowIdx, headerScore } = detectHeaderRow(best.matrix);
   const headerRow = best.matrix[headerRowIdx] || [];
   const cols = inferColumns(headerRow);
+  cols.itemCol = inferItemNumberColumn(best.matrix, headerRowIdx, cols.itemCol);
 
   // Confidence: both columns found = high, one = medium, none = low
   let confidence = 'low';
