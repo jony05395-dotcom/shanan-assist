@@ -4,7 +4,8 @@
   "type": "module",
   "scripts": {
     "dev": "node --watch src/index.js",
-    "start": "node src/index.js"
+    "start": "node src/index.js",
+    "test": "node --test"
   },
   "dependencies": {
     "bcryptjs": "^3.0.2",
@@ -16,5 +17,8 @@
     "pg": "^8.16.3",
     "pg-mem": "^3.0.5",
     "uuid": "^11.1.0"
+  },
+  "devDependencies": {
+    "supertest": "^7.1.4"
   }
 }

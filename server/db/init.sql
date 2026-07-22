@@ -18,6 +18,7 @@ CREATE TABLE IF NOT EXISTS records (
 );
 
 CREATE INDEX IF NOT EXISTS records_entity_idx ON records(entity);
+CREATE INDEX IF NOT EXISTS records_created_by_idx ON records(created_by);
 CREATE INDEX IF NOT EXISTS records_data_idx ON records USING gin(data);
 
 CREATE TABLE IF NOT EXISTS files (
@@ -29,3 +30,5 @@ CREATE TABLE IF NOT EXISTS files (
   created_by uuid REFERENCES users(id) ON DELETE SET NULL,
   created_at timestamptz NOT NULL DEFAULT now()
 );
+
+CREATE INDEX IF NOT EXISTS files_created_by_idx ON files(created_by);

@@ -1,39 +1,30 @@
-**Welcome to your Base44 project** 
+# Shanan Assist — standalone
 
-**About**
+Independent Shanan Assist runtime with a React/Vite frontend, Node/Express API,
+PostgreSQL database, private file storage, and optional OpenAI integration.
 
-View and Edit  your app on [Base44.com](http://Base44.com) 
+## Local Docker setup
 
-This project contains everything you need to run your app locally.
+1. Copy `.env.example` to `.env`.
+2. Replace `POSTGRES_PASSWORD` and `JWT_SECRET` with long, unique random values.
+3. Run `docker compose up --build`.
+4. Open `http://localhost:8080`.
 
-**Edit the code in your local development environment**
+Docker Compose intentionally refuses to start without the two required secrets.
+Uploaded protocol files are served only through authenticated API routes. Domain
+records are isolated by their owning user or assessment, with administrator access
+reserved for explicit admin accounts.
 
-Any change pushed to the repo will also be reflected in the Base44 Builder.
+## Verification
 
-**Prerequisites:** 
-
-1. Clone the repository using the project's Git URL 
-2. Navigate to the project directory
-3. Install dependencies: `npm install`
-4. Create an `.env.local` file and set the right environment variables
-
+```bash
+npm ci
+npm test
+npm run build
+cd server
+npm ci
+npm test
 ```
-VITE_BASE44_APP_ID=your_app_id
-VITE_BASE44_APP_BASE_URL=your_backend_url
 
-e.g.
-VITE_BASE44_APP_ID=cbef744a8545c389ef439ea6
-VITE_BASE44_APP_BASE_URL=https://my-to-do-list-81bfaad7.base44.app
-```
-
-Run the app: `npm run dev`
-
-**Publish your changes**
-
-Open [Base44.com](http://Base44.com) and click on Publish.
-
-**Docs & Support**
-
-Documentation: [https://docs.base44.com/Integrations/Using-GitHub](https://docs.base44.com/Integrations/Using-GitHub)
-
-Support: [https://app.base44.com/support](https://app.base44.com/support)
+This remains a migration-stage system. Do not use real assessment data until the
+remaining production-readiness items in `MIGRATION.md` are complete.
