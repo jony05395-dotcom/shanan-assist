@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "node --watch src/index.js",
     "start": "node src/index.js",
-    "test": "node --test"
+    "test": "node --test",
+    "seed:test-items": "node scripts/seed-test-items.js"
   },
   "dependencies": {
     "bcryptjs": "^3.0.2",
@@ -16,7 +17,8 @@
     "multer": "^2.0.2",
     "pg": "^8.16.3",
     "pg-mem": "^3.0.5",
-    "uuid": "^11.1.0"
+    "uuid": "^11.1.0",
+    "xlsx": "^0.18.5"
   },
   "devDependencies": {
     "supertest": "^7.1.4"
