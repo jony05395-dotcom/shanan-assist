@@ -1,0 +1,43 @@
+{
+  "name": "Response",
+  "type": "object",
+  "properties": {
+    "assessment_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05d4\u05e2\u05e8\u05db\u05d4"
+    },
+    "item_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05e4\u05e8\u05d9\u05d8 \u05d4\u05de\u05d1\u05d7\u05df"
+    },
+    "item_number": {
+      "type": "number",
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05d4\u05e4\u05e8\u05d9\u05d8"
+    },
+    "response_text": {
+      "type": "string",
+      "description": "\u05ea\u05e9\u05d5\u05d1\u05ea \u05d4\u05e0\u05d1\u05d3\u05e7"
+    },
+    "is_blank": {
+      "type": "boolean",
+      "description": "\u05d4\u05d0\u05dd \u05d4\u05ea\u05e9\u05d5\u05d1\u05d4 \u05e8\u05d9\u05e7\u05d4",
+      "default": false
+    },
+    "response_time_seconds": {
+      "type": "number",
+      "description": "\u05d6\u05de\u05df \u05ea\u05e9\u05d5\u05d1\u05d4 \u05d1\u05e9\u05e0\u05d9\u05d5\u05ea"
+    },
+    "observation_note": {
+      "type": "string",
+      "description": "\u05d4\u05e2\u05e8\u05ea \u05ea\u05e6\u05e4\u05d9\u05ea"
+    },
+    "import_row_number": {
+      "type": "number",
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05e9\u05d5\u05e8\u05d4 \u05d1\u05e7\u05d5\u05d1\u05e5 \u05d4\u05de\u05d9\u05d5\u05d1\u05d0"
+    }
+  },
+  "required": [
+    "assessment_id",
+    "item_number"
+  ]
+}

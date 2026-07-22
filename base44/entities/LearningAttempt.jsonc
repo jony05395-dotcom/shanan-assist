@@ -1,0 +1,147 @@
+{
+  "name": "LearningAttempt",
+  "type": "object",
+  "properties": {
+    "session_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05e1\u05e9\u05df \u05d4\u05dc\u05de\u05d9\u05d3\u05d4"
+    },
+    "user_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05de\u05e9\u05ea\u05de\u05e9"
+    },
+    "source_example_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d3\u05d5\u05d2\u05de\u05ea \u05d4\u05de\u05e7\u05d5\u05e8"
+    },
+    "item_number": {
+      "type": "number",
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05d4\u05e4\u05e8\u05d9\u05d8"
+    },
+    "category_number": {
+      "type": "number",
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05d4\u05e7\u05d8\u05d2\u05d5\u05e8\u05d9\u05d4"
+    },
+    "sentence_stem_snapshot": {
+      "type": "string",
+      "description": "\u05ea\u05d7\u05d9\u05dc\u05d9\u05ea \u05d4\u05de\u05e9\u05e4\u05d8 (snapshot)"
+    },
+    "subject_response_snapshot": {
+      "type": "string",
+      "description": "\u05ea\u05e9\u05d5\u05d1\u05ea \u05d4\u05e0\u05d1\u05d3\u05e7 (snapshot)"
+    },
+    "user_score": {
+      "type": "string",
+      "enum": [
+        "Plus",
+        "Minus",
+        "R1",
+        "R2",
+        "R3",
+        "US"
+      ],
+      "description": "\u05d4\u05e6\u05d9\u05d5\u05df \u05e9\u05d1\u05d7\u05e8 \u05d4\u05de\u05e9\u05ea\u05de\u05e9"
+    },
+    "user_focus_code": {
+      "type": "string",
+      "enum": [
+        "P",
+        "O",
+        "S",
+        "NotApplicable"
+      ],
+      "description": "\u05e7\u05d5\u05d3 \u05d4\u05e4\u05d5\u05e7\u05d5\u05e1 \u05e9\u05d1\u05d7\u05e8 \u05d4\u05de\u05e9\u05ea\u05de\u05e9"
+    },
+    "user_pathology_flag": {
+      "type": "boolean",
+      "default": false,
+      "description": "\u05d4\u05d0\u05dd \u05d4\u05de\u05e9\u05ea\u05de\u05e9 \u05e1\u05d9\u05de\u05df \u05d1\u05d3\u05d9\u05e7\u05d4 \u05de\u05e7\u05e6\u05d5\u05e2\u05d9\u05ea"
+    },
+    "user_reasoning": {
+      "type": "string",
+      "description": "\u05d4\u05e0\u05d9\u05de\u05d5\u05e7 \u05e9\u05db\u05ea\u05d1 \u05d4\u05de\u05e9\u05ea\u05de\u05e9"
+    },
+    "submitted_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "\u05d6\u05de\u05df \u05d4\u05d2\u05e9\u05d4 \u05e9\u05dc \u05d4\u05e0\u05d9\u05e1\u05d9\u05d5\u05df"
+    },
+    "approved_score_snapshot": {
+      "type": "string",
+      "enum": [
+        "Plus",
+        "Minus",
+        "R1",
+        "R2",
+        "R3",
+        "US"
+      ],
+      "description": "\u05d4\u05e6\u05d9\u05d5\u05df \u05d4\u05de\u05d0\u05d5\u05e9\u05e8 (snapshot)"
+    },
+    "approved_focus_code_snapshot": {
+      "type": "string",
+      "enum": [
+        "P",
+        "O",
+        "S",
+        "NotApplicable"
+      ],
+      "description": "\u05e7\u05d5\u05d3 \u05d4\u05e4\u05d5\u05e7\u05d5\u05e1 \u05d4\u05de\u05d0\u05d5\u05e9\u05e8 (snapshot)"
+    },
+    "approved_pathology_flag_snapshot": {
+      "type": "boolean",
+      "description": "\u05d3\u05d2\u05dc \u05d1\u05d3\u05d9\u05e7\u05d4 \u05de\u05e7\u05e6\u05d5\u05e2\u05d9\u05ea \u05de\u05d0\u05d5\u05e9\u05e8 (snapshot)"
+    },
+    "approved_explanation_snapshot": {
+      "type": "string",
+      "description": "\u05d4\u05d4\u05e1\u05d1\u05e8 \u05d4\u05de\u05d0\u05d5\u05e9\u05e8 (snapshot)"
+    },
+    "rule_text_snapshot": {
+      "type": "string",
+      "description": "\u05d8\u05e7\u05e1\u05d8 \u05d4\u05db\u05dc\u05dc \u05d4\u05e8\u05dc\u05d5\u05d5\u05e0\u05d8\u05d9 (snapshot)"
+    },
+    "evidence_text_snapshot": {
+      "type": "string",
+      "description": "\u05d4\u05e8\u05d0\u05d9\u05d4 \u05de\u05d4\u05ea\u05e9\u05d5\u05d1\u05d4 (snapshot)"
+    },
+    "ambiguity_note_snapshot": {
+      "type": "string",
+      "description": "\u05d4\u05e2\u05e8\u05ea \u05e2\u05de\u05d9\u05de\u05d5\u05ea (snapshot)"
+    },
+    "score_match": {
+      "type": "boolean",
+      "description": "\u05d4\u05d0\u05dd \u05d4\u05e6\u05d9\u05d5\u05df \u05ea\u05d0\u05dd"
+    },
+    "focus_code_match": {
+      "type": "boolean",
+      "description": "\u05d4\u05d0\u05dd \u05e7\u05d5\u05d3 \u05d4\u05e4\u05d5\u05e7\u05d5\u05e1 \u05ea\u05d0\u05dd"
+    },
+    "pathology_flag_match": {
+      "type": "boolean",
+      "description": "\u05d4\u05d0\u05dd \u05d3\u05d2\u05dc \u05d4\u05d1\u05d3\u05d9\u05e7\u05d4 \u05ea\u05d0\u05dd"
+    },
+    "comparison_status": {
+      "type": "string",
+      "enum": [
+        "full_match",
+        "partial_match",
+        "different",
+        "professionally_ambiguous"
+      ],
+      "description": "\u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05d4\u05e9\u05d5\u05d5\u05d0\u05d4"
+    }
+  },
+  "required": [
+    "session_id",
+    "user_id",
+    "source_example_id",
+    "item_number",
+    "category_number",
+    "sentence_stem_snapshot",
+    "subject_response_snapshot",
+    "user_score",
+    "user_reasoning",
+    "submitted_at",
+    "comparison_status"
+  ]
+}

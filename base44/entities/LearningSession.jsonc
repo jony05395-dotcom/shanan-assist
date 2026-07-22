@@ -1,0 +1,63 @@
+{
+  "name": "LearningSession",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05de\u05e9\u05ea\u05de\u05e9"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "in_progress",
+        "completed",
+        "abandoned"
+      ],
+      "default": "in_progress",
+      "description": "\u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05ea\u05e8\u05d2\u05d5\u05dc"
+    },
+    "started_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "\u05d6\u05de\u05df \u05d4\u05ea\u05d7\u05dc\u05ea \u05d4\u05ea\u05e8\u05d2\u05d5\u05dc"
+    },
+    "completed_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "\u05d6\u05de\u05df \u05e1\u05d9\u05d5\u05dd \u05d4\u05ea\u05e8\u05d2\u05d5\u05dc"
+    },
+    "exercise_count": {
+      "type": "number",
+      "description": "\u05e1\u05da \u05db\u05dc \u05d4\u05ea\u05e8\u05d2\u05d5\u05dc\u05d9\u05dd \u05d1\u05e1\u05e9\u05df"
+    },
+    "current_index": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05d4\u05d0\u05d9\u05e0\u05d3\u05e7\u05e1 \u05d4\u05e0\u05d5\u05db\u05d7\u05d9 \u05d1\u05ea\u05e8\u05d2\u05d5\u05dc"
+    },
+    "score_match_count": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05d4\u05ea\u05d0\u05de\u05d5\u05ea \u05e6\u05d9\u05d5\u05df \u05de\u05dc\u05d0\u05d5\u05ea"
+    },
+    "focus_code_match_count": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05d4\u05ea\u05d0\u05de\u05d5\u05ea \u05e7\u05d5\u05d3 \u05e4\u05d5\u05e7\u05d5\u05e1"
+    },
+    "category_filter": {
+      "type": "string",
+      "description": "\u05e1\u05d9\u05e0\u05d5\u05df \u05e7\u05d8\u05d2\u05d5\u05e8\u05d9\u05d4 \u05e9\u05e0\u05d1\u05d7\u05e8"
+    },
+    "selected_examples": {
+      "type": "string",
+      "description": "\u05e8\u05e9\u05d9\u05de\u05ea \u05de\u05d6\u05d4\u05d9 \u05d4\u05d3\u05d5\u05d2\u05de\u05d0\u05d5\u05ea \u05d4\u05e0\u05d1\u05d7\u05e8\u05d5\u05ea (JSON array)"
+    }
+  },
+  "required": [
+    "user_id",
+    "status",
+    "started_at",
+    "exercise_count"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "name": "ScoringReview",
+  "type": "object",
+  "properties": {
+    "assessment_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05d4\u05e2\u05e8\u05db\u05d4"
+    },
+    "response_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05ea\u05e9\u05d5\u05d1\u05d4"
+    },
+    "ai_scoring_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05e8\u05e9\u05d5\u05de\u05ea \u05d4-AI"
+    },
+    "item_number": {
+      "type": "number",
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05e4\u05e8\u05d9\u05d8"
+    },
+    "review_status": {
+      "type": "string",
+      "enum": [
+        "Pending",
+        "Accepted",
+        "Overridden",
+        "HumanDecisionRequired",
+        "TechnicalFailure"
+      ],
+      "default": "Pending",
+      "description": "\u05e1\u05d8\u05d8\u05d5\u05e1 \u05d1\u05e7\u05e8\u05d4"
+    },
+    "final_score": {
+      "type": "string",
+      "enum": [
+        "Plus",
+        "Minus",
+        "R1",
+        "R2",
+        "R3",
+        "US"
+      ],
+      "description": "\u05e6\u05d9\u05d5\u05df \u05e1\u05d5\u05e4\u05d9"
+    },
+    "final_focus_code": {
+      "type": "string",
+      "enum": [
+        "P",
+        "O",
+        "S",
+        "NotApplicable"
+      ],
+      "description": "\u05e7\u05d5\u05d3 \u05e4\u05d5\u05e7\u05d5\u05e1 \u05e1\u05d5\u05e4\u05d9"
+    },
+    "final_pathology_flag": {
+      "type": "boolean",
+      "default": false,
+      "description": "\u05d3\u05d2\u05dc \u05e4\u05ea\u05d5\u05dc\u05d5\u05d2\u05d9\u05d4 \u05e1\u05d5\u05e4\u05d9"
+    },
+    "reviewer_reason": {
+      "type": "string",
+      "description": "\u05e0\u05d9\u05de\u05d5\u05e7 \u05dc\u05d4\u05db\u05e8\u05e2\u05ea \u05d4\u05de\u05e2\u05e8\u05d9\u05da"
+    },
+    "reviewed_by": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05de\u05e2\u05e8\u05d9\u05da"
+    },
+    "reviewed_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "\u05ea\u05d0\u05e8\u05d9\u05da \u05d1\u05d9\u05e7\u05d5\u05e8\u05ea"
+    },
+    "attention_classification": {
+      "type": "string",
+      "enum": [
+        "QuickApproval",
+        "NeedsReview",
+        "RequiresDecision"
+      ],
+      "description": "\u05e1\u05d9\u05d5\u05d5\u05d2 \u05ea\u05e9\u05d5\u05de\u05ea \u05dc\u05d1"
+    },
+    "initial_proposal_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05d4\u05e6\u05e2\u05d4 \u05d4\u05e8\u05d0\u05e9\u05d5\u05e0\u05d9\u05ea \u05d4\u05d1\u05dc\u05ea\u05d9-\u05e0\u05d9\u05ea\u05e0\u05ea \u05dc\u05e9\u05d9\u05e0\u05d5\u05d9"
+    }
+  },
+  "required": [
+    "assessment_id",
+    "response_id",
+    "ai_scoring_id",
+    "item_number",
+    "review_status"
+  ]
+}

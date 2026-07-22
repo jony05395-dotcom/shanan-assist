@@ -1,0 +1,163 @@
+{
+  "name": "AIScoring",
+  "type": "object",
+  "properties": {
+    "assessment_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05d4\u05e2\u05e8\u05db\u05d4"
+    },
+    "response_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05ea\u05e9\u05d5\u05d1\u05d4"
+    },
+    "test_item_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05e4\u05e8\u05d9\u05d8 \u05d4\u05de\u05d1\u05d7\u05df"
+    },
+    "item_number": {
+      "type": "number",
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05e4\u05e8\u05d9\u05d8"
+    },
+    "category_number": {
+      "type": "number",
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05e7\u05d8\u05d2\u05d5\u05e8\u05d9\u05d4"
+    },
+    "prompt_version": {
+      "type": "string",
+      "description": "\u05d2\u05e8\u05e1\u05ea \u05d4\u05e4\u05e8\u05d5\u05de\u05e4\u05d8"
+    },
+    "model_name": {
+      "type": "string",
+      "description": "\u05e9\u05dd \u05d4\u05de\u05d5\u05d3\u05dc"
+    },
+    "proposed_score": {
+      "type": "string",
+      "enum": [
+        "Plus",
+        "Minus",
+        "R1",
+        "R2",
+        "R3",
+        "US"
+      ],
+      "description": "\u05e6\u05d9\u05d5\u05df \u05de\u05d5\u05e6\u05e2"
+    },
+    "focus_code": {
+      "type": "string",
+      "enum": [
+        "P",
+        "O",
+        "S",
+        "NotApplicable"
+      ],
+      "description": "\u05e7\u05d5\u05d3 \u05e4\u05d5\u05e7\u05d5\u05e1"
+    },
+    "pathology_flag": {
+      "type": "boolean",
+      "default": false,
+      "description": "\u05d3\u05d2\u05dc \u05e4\u05ea\u05d5\u05dc\u05d5\u05d2\u05d9\u05d4"
+    },
+    "confidence": {
+      "type": "string",
+      "enum": [
+        "High",
+        "Medium",
+        "Low"
+      ],
+      "description": "\u05e8\u05de\u05ea \u05d1\u05d9\u05d8\u05d7\u05d5\u05df"
+    },
+    "explanation": {
+      "type": "string",
+      "description": "\u05d4\u05e1\u05d1\u05e8"
+    },
+    "evidence_quote": {
+      "type": "string",
+      "description": "\u05e6\u05d9\u05d8\u05d5\u05d8 \u05e8\u05d0\u05d9\u05d4"
+    },
+    "alternative_score": {
+      "type": "string",
+      "description": "\u05e6\u05d9\u05d5\u05df \u05d7\u05dc\u05d5\u05e4\u05d9"
+    },
+    "alternative_explanation": {
+      "type": "string",
+      "description": "\u05d4\u05e1\u05d1\u05e8 \u05d7\u05dc\u05d5\u05e4\u05d9"
+    },
+    "requires_human_review": {
+      "type": "boolean",
+      "default": false,
+      "description": "\u05e0\u05d3\u05e8\u05e9\u05ea \u05d1\u05d3\u05d9\u05e7\u05d4 \u05d0\u05e0\u05d5\u05e9\u05d9\u05ea"
+    },
+    "knowledge_rule_codes": {
+      "type": "string",
+      "description": "\u05e7\u05d5\u05d3\u05d9 \u05db\u05dc\u05dc\u05d9\u05dd \u05e9\u05d4\u05d5\u05e4\u05e2\u05dc\u05d5 (JSON)"
+    },
+    "knowledge_example_ids": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d9 \u05d3\u05d5\u05d2\u05de\u05d0\u05d5\u05ea \u05e9\u05d4\u05d5\u05e4\u05e2\u05dc\u05d5 (JSON)"
+    },
+    "raw_model_output": {
+      "type": "string",
+      "description": "\u05e4\u05dc\u05d8 \u05d2\u05d5\u05dc\u05de\u05d9 \u05de\u05d4\u05de\u05d5\u05d3\u05dc"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Pending",
+        "Completed",
+        "Failed"
+      ],
+      "default": "Pending",
+      "description": "\u05e1\u05d8\u05d8\u05d5\u05e1"
+    },
+    "error_message": {
+      "type": "string",
+      "description": "\u05d4\u05d5\u05d3\u05e2\u05ea \u05e9\u05d2\u05d9\u05d0\u05d4"
+    },
+    "is_initial_proposal": {
+      "type": "boolean",
+      "default": true,
+      "description": "\u05d4\u05d0\u05dd \u05d6\u05d5\u05d4\u05d9 \u05d4\u05e6\u05e2\u05d4 \u05e8\u05d0\u05e9\u05d5\u05e0\u05d9\u05ea \u05d4\u05d1\u05dc\u05ea\u05d9-\u05e0\u05d9\u05ea\u05e0\u05ea \u05dc\u05e9\u05d9\u05e0\u05d5\u05d9"
+    },
+    "hybrid_scoring_run_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05e8\u05e6\u05ea \u05d4\u05e6\u05d9\u05d9\u05e0\u05d5\u05df"
+    },
+    "provider_name": {
+      "type": "string",
+      "description": "\u05e9\u05dd \u05d4\u05e1\u05e4\u05e7 \u05e9\u05d4\u05e4\u05d9\u05e7 \u05d0\u05ea \u05d4\u05d4\u05e6\u05e2\u05d4 (base44/mock/external_openai_proxy)"
+    },
+    "schema_version": {
+      "type": "string",
+      "description": "\u05d2\u05e8\u05e1\u05ea \u05e1\u05db\u05de\u05ea \u05d4\u05d0\u05d9\u05de\u05d5\u05ea"
+    },
+    "provider_run_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05e8\u05e6\u05ea \u05d4\u05e1\u05e4\u05e7"
+    },
+    "input_tokens": {
+      "type": "number",
+      "description": "\u05d8\u05d5\u05e7\u05e0\u05d9\u05dd \u05e0\u05db\u05e0\u05e1\u05d9\u05dd (\u05d0\u05dd \u05d6\u05de\u05d9\u05df \u05de\u05d4\u05e1\u05e4\u05e7)"
+    },
+    "output_tokens": {
+      "type": "number",
+      "description": "\u05d8\u05d5\u05e7\u05e0\u05d9\u05dd \u05d9\u05d5\u05e6\u05d0\u05d9\u05dd (\u05d0\u05dd \u05d6\u05de\u05d9\u05df \u05de\u05d4\u05e1\u05e4\u05e7)"
+    },
+    "total_tokens": {
+      "type": "number",
+      "description": "\u05e1\u05da \u05db\u05dc \u05d4\u05d8\u05d5\u05e7\u05e0\u05d9\u05dd (\u05d0\u05dd \u05d6\u05de\u05d9\u05df \u05de\u05d4\u05e1\u05e4\u05e7)"
+    },
+    "estimated_cost": {
+      "type": "number",
+      "description": "\u05e2\u05dc\u05d5\u05ea \u05de\u05e9\u05d5\u05e2\u05e8\u05db\u05ea (\u05d0\u05dd \u05d6\u05de\u05d9\u05e0\u05d4 \u05de\u05d4\u05e1\u05e4\u05e7)"
+    }
+  },
+  "required": [
+    "assessment_id",
+    "response_id",
+    "test_item_id",
+    "item_number",
+    "category_number",
+    "prompt_version",
+    "status"
+  ]
+}

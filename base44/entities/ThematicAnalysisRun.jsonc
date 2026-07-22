@@ -1,0 +1,94 @@
+{
+  "name": "ThematicAnalysisRun",
+  "type": "object",
+  "properties": {
+    "assessment_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05d4\u05e2\u05e8\u05db\u05d4"
+    },
+    "started_by_user_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05de\u05e9\u05ea\u05de\u05e9 \u05e9\u05d4\u05ea\u05d7\u05d9\u05dc \u05d0\u05ea \u05d4\u05d4\u05e8\u05e6\u05d4"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Planned",
+        "Running",
+        "Completed",
+        "PartiallyCompleted",
+        "Failed",
+        "Cancelled"
+      ],
+      "default": "Planned",
+      "description": "\u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05d4\u05e8\u05e6\u05d4"
+    },
+    "started_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "\u05d6\u05de\u05df \u05d4\u05ea\u05d7\u05dc\u05d4"
+    },
+    "completed_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "\u05d6\u05de\u05df \u05e1\u05d9\u05d5\u05dd"
+    },
+    "scoring_snapshot_reference": {
+      "type": "string",
+      "description": "\u05d4\u05e4\u05e0\u05d9\u05d4 \u05dc\u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05e6\u05d9\u05d9\u05e0\u05d5\u05df \u05d4\u05e1\u05d5\u05e4\u05d9 \u05e9\u05e0\u05d5\u05e6\u05dc"
+    },
+    "quantitative_profile_snapshot_reference": {
+      "type": "string",
+      "description": "\u05d4\u05e4\u05e0\u05d9\u05d4 \u05dc\u05e4\u05e8\u05d5\u05e4\u05d9\u05dc \u05d4\u05db\u05de\u05d5\u05ea\u05d9 \u05d4\u05de\u05d0\u05d5\u05e9\u05e8"
+    },
+    "prompt_version": {
+      "type": "string",
+      "description": "\u05d2\u05e8\u05e1\u05ea \u05d4\u05e4\u05e8\u05d5\u05de\u05e4\u05d8"
+    },
+    "model_name": {
+      "type": "string",
+      "description": "\u05e9\u05dd \u05d4\u05de\u05d5\u05d3\u05dc"
+    },
+    "knowledge_base_version": {
+      "type": "string",
+      "description": "\u05d2\u05e8\u05e1\u05ea \u05d1\u05e1\u05d9\u05e1 \u05d4\u05d9\u05d3\u05e2"
+    },
+    "response_count": {
+      "type": "number",
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05ea\u05e9\u05d5\u05d1\u05d5\u05ea \u05e9\u05e0\u05db\u05dc\u05dc\u05d5"
+    },
+    "proposal_count": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05d4\u05e6\u05e2\u05d5\u05ea \u05e9\u05e0\u05d5\u05e6\u05e8\u05d5"
+    },
+    "quick_approval_count": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05d4\u05e6\u05e2\u05d5\u05ea \u05dc\u05d0\u05d9\u05e9\u05d5\u05e8 \u05de\u05d4\u05d9\u05e8"
+    },
+    "needs_review_count": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05d4\u05e6\u05e2\u05d5\u05ea \u05d4\u05d3\u05d5\u05e8\u05e9\u05d5\u05ea \u05e2\u05d9\u05d5\u05df"
+    },
+    "requires_decision_count": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05d4\u05e6\u05e2\u05d5\u05ea \u05d4\u05d3\u05d5\u05e8\u05e9\u05d5\u05ea \u05d4\u05db\u05e8\u05e2\u05d4"
+    },
+    "technical_failure_count": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05db\u05e9\u05dc\u05d9\u05dd \u05d8\u05db\u05e0\u05d9\u05d9\u05dd"
+    },
+    "error_message": {
+      "type": "string",
+      "description": "\u05d4\u05d5\u05d3\u05e2\u05ea \u05e9\u05d2\u05d9\u05d0\u05d4 \u05d0\u05dd \u05e0\u05db\u05e9\u05dc"
+    }
+  },
+  "required": [
+    "assessment_id",
+    "started_by_user_id"
+  ]
+}

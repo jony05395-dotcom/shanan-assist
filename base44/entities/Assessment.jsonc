@@ -1,0 +1,212 @@
+{
+  "name": "Assessment",
+  "type": "object",
+  "properties": {
+    "subject_code": {
+      "type": "string",
+      "description": "\u05e7\u05d5\u05d3 \u05e0\u05d1\u05d3\u05e7 \u05d0\u05e0\u05d5\u05e0\u05d9\u05de\u05d9"
+    },
+    "evaluator_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05de\u05e2\u05e8\u05d9\u05da \u05d4\u05de\u05d7\u05d5\u05d1\u05e8"
+    },
+    "test_version": {
+      "type": "string",
+      "default": "Course_65_Items_2026",
+      "description": "\u05d2\u05e8\u05e1\u05ea \u05d4\u05de\u05d1\u05d7\u05df"
+    },
+    "assessment_date": {
+      "type": "string",
+      "format": "date",
+      "description": "\u05ea\u05d0\u05e8\u05d9\u05da \u05d4\u05e2\u05d1\u05e8\u05ea \u05d4\u05de\u05d1\u05d7\u05df"
+    },
+    "assessment_purpose": {
+      "type": "string",
+      "description": "\u05de\u05d8\u05e8\u05ea \u05d4\u05d4\u05e2\u05e8\u05db\u05d4"
+    },
+    "administration_mode": {
+      "type": "string",
+      "enum": [
+        "examiner_present",
+        "online_self_administered",
+        "unknown"
+      ],
+      "default": "unknown",
+      "description": "\u05d0\u05d5\u05e4\u05df \u05d4\u05e2\u05d1\u05e8\u05ea \u05d4\u05de\u05d1\u05d7\u05df"
+    },
+    "observation_available": {
+      "type": "boolean",
+      "default": false,
+      "description": "\u05d4\u05d0\u05dd \u05e7\u05d9\u05d9\u05de\u05d9\u05dd \u05e0\u05ea\u05d5\u05e0\u05d9 \u05ea\u05e6\u05e4\u05d9\u05ea"
+    },
+    "observation_notes": {
+      "type": "string",
+      "description": "\u05d4\u05e2\u05e8\u05d5\u05ea \u05ea\u05e6\u05e4\u05d9\u05ea\u05d9\u05d5\u05ea"
+    },
+    "response_metadata_available": {
+      "type": "boolean",
+      "default": false,
+      "description": "\u05d4\u05d0\u05dd \u05e7\u05d9\u05d9\u05de\u05d9\u05dd \u05e0\u05ea\u05d5\u05e0\u05d9 \u05de\u05d8\u05d0-\u05d3\u05d0\u05d8\u05d4 \u05e9\u05dc \u05ea\u05d2\u05d5\u05d1\u05d5\u05ea"
+    },
+    "duration_minutes": {
+      "type": "number",
+      "description": "\u05d6\u05de\u05df \u05d1\u05d9\u05e6\u05d5\u05e2 \u05db\u05d5\u05dc\u05dc \u05d1\u05d3\u05e7\u05d5\u05ea"
+    },
+    "reminder_given": {
+      "type": "string",
+      "enum": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "description": "\u05d4\u05d0\u05dd \u05e0\u05d9\u05ea\u05e0\u05d4 \u05ea\u05d6\u05db\u05d5\u05e8\u05ea \u05dc\u05d2\u05d1\u05d9 \u05d3\u05d9\u05dc\u05d5\u05d2\u05d9\u05dd"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Draft",
+        "ResponsesComplete",
+        "ReadyForAnalysis"
+      ],
+      "default": "Draft",
+      "description": "\u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05d4\u05e2\u05e8\u05db\u05d4"
+    },
+    "source_type": {
+      "type": "string",
+      "enum": [
+        "Manual",
+        "Excel",
+        "CSV"
+      ],
+      "description": "\u05de\u05e7\u05d5\u05e8 \u05d4\u05d4\u05d6\u05e0\u05d4"
+    },
+    "original_filename": {
+      "type": "string",
+      "description": "\u05e9\u05dd \u05d4\u05e7\u05d5\u05d1\u05e5 \u05d4\u05de\u05e7\u05d5\u05e8\u05d9"
+    },
+    "workspace_mode": {
+      "type": "string",
+      "enum": [
+        "Professional",
+        "Learning"
+      ],
+      "default": "Professional",
+      "description": "\u05de\u05e6\u05d1 \u05e2\u05d1\u05d5\u05d3\u05d4"
+    },
+    "learning_owner_user_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05de\u05e9\u05ea\u05de\u05e9 \u05d1\u05de\u05e6\u05d1 \u05dc\u05de\u05d9\u05d3\u05d4"
+    },
+    "learning_source_type": {
+      "type": "string",
+      "enum": [
+        "UploadedAnonymized",
+        "SyntheticTemplate"
+      ],
+      "description": "\u05e1\u05d5\u05d2 \u05de\u05e7\u05d5\u05e8 \u05d1\u05e1\u05d1\u05d9\u05d1\u05ea \u05dc\u05de\u05d9\u05d3\u05d4"
+    },
+    "learning_stage": {
+      "type": "string",
+      "enum": [
+        "Intake",
+        "HumanScoring",
+        "HumanScoringLocked",
+        "AIItemAnalysisAvailable",
+        "ItemComparisonReviewed",
+        "HumanThematicAnalysis",
+        "HumanThematicLocked",
+        "AIThematicAnalysisAvailable",
+        "HumanReportDraft",
+        "HumanReportLocked",
+        "AIReportAvailable",
+        "Completed"
+      ],
+      "description": "\u05e9\u05dc\u05d1 \u05d4\u05e2\u05d1\u05d5\u05d3\u05d4 \u05d1\u05e1\u05d1\u05d9\u05d1\u05ea \u05dc\u05de\u05d9\u05d3\u05d4"
+    },
+    "data_anonymization_confirmed": {
+      "type": "boolean",
+      "default": false,
+      "description": "\u05d0\u05d9\u05e9\u05d5\u05e8 \u05d0\u05e0\u05d5\u05e0\u05d9\u05de\u05d9\u05d5\u05ea"
+    },
+    "data_anonymization_confirmed_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "\u05d6\u05de\u05df \u05d0\u05d9\u05e9\u05d5\u05e8 \u05d4\u05d0\u05e0\u05d5\u05e0\u05d9\u05de\u05d9\u05d5\u05ea"
+    },
+    "learner_scoring_locked_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "\u05d6\u05de\u05df \u05e0\u05e2\u05d9\u05dc\u05ea \u05d4\u05e6\u05d9\u05d9\u05e0\u05d5\u05df"
+    },
+    "learner_thematic_locked_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "\u05d6\u05de\u05df \u05e0\u05e2\u05d9\u05dc\u05ea \u05d4\u05e0\u05d9\u05ea\u05d5\u05d7 \u05d4\u05ea\u05de\u05d8\u05d9"
+    },
+    "learner_report_locked_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "\u05d6\u05de\u05df \u05e0\u05e2\u05d9\u05dc\u05ea \u05d8\u05d9\u05d5\u05d8\u05ea \u05d4\u05d3\u05d5\u05d7"
+    },
+    "professional_thematic_status": {
+      "type": "string",
+      "enum": [
+        "NotStarted",
+        "Running",
+        "ReviewRequired",
+        "Completed",
+        "PartiallyCompleted",
+        "Failed"
+      ],
+      "default": "NotStarted",
+      "description": "\u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05e0\u05d9\u05ea\u05d5\u05d7 \u05d4\u05ea\u05de\u05d8\u05d9 \u05d4\u05de\u05e7\u05e6\u05d5\u05e2\u05d9"
+    },
+    "latest_thematic_analysis_run_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05d4\u05e8\u05e6\u05d4 \u05d4\u05d0\u05d7\u05e8\u05d5\u05e0\u05d4 \u05e9\u05dc \u05d4\u05e0\u05d9\u05ea\u05d5\u05d7 \u05d4\u05ea\u05de\u05d8\u05d9"
+    },
+    "pending_thematic_quick_approval_count": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05ea\u05de\u05d5\u05ea \u05d4\u05de\u05de\u05ea\u05d9\u05e0\u05d5\u05ea \u05dc\u05d0\u05d9\u05e9\u05d5\u05e8 \u05de\u05d4\u05d9\u05e8"
+    },
+    "pending_thematic_review_count": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05ea\u05de\u05d5\u05ea \u05d4\u05d3\u05d5\u05e8\u05e9\u05d5\u05ea \u05e2\u05d9\u05d5\u05df"
+    },
+    "pending_thematic_decision_count": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05ea\u05de\u05d5\u05ea \u05d4\u05d3\u05d5\u05e8\u05e9\u05d5\u05ea \u05d4\u05db\u05e8\u05e2\u05d4"
+    },
+    "approved_thematic_count": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05ea\u05de\u05d5\u05ea \u05e9\u05d0\u05d5\u05e9\u05e8\u05d5"
+    },
+    "edited_thematic_count": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05ea\u05de\u05d5\u05ea \u05e9\u05e0\u05e2\u05e8\u05db\u05d5"
+    },
+    "rejected_thematic_count": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05ea\u05de\u05d5\u05ea \u05e9\u05e0\u05d3\u05d7\u05d5"
+    },
+    "manual_thematic_count": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05ea\u05de\u05d5\u05ea \u05e9\u05e0\u05d5\u05e1\u05e4\u05d5 \u05e2\u05dc \u05d9\u05d3\u05d9 \u05d4\u05de\u05e2\u05e8\u05d9\u05da"
+    },
+    "thematic_technical_failure_count": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05db\u05e9\u05dc\u05d9\u05dd \u05d8\u05db\u05e0\u05d9\u05d9\u05dd \u05d1\u05e0\u05d9\u05ea\u05d5\u05d7 \u05ea\u05de\u05d8\u05d9"
+    }
+  },
+  "required": [
+    "subject_code"
+  ]
+}

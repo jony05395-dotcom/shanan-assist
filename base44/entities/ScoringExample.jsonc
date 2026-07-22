@@ -1,0 +1,127 @@
+{
+  "name": "ScoringExample",
+  "type": "object",
+  "properties": {
+    "test_item_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05e4\u05e8\u05d9\u05d8 \u05d4\u05de\u05d1\u05d7\u05df"
+    },
+    "item_number": {
+      "type": "number",
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05e4\u05e8\u05d9\u05d8"
+    },
+    "example_response": {
+      "type": "string",
+      "description": "\u05ea\u05e9\u05d5\u05d1\u05d4 \u05dc\u05d3\u05d5\u05d2\u05de\u05d4"
+    },
+    "proposed_score": {
+      "type": "string",
+      "enum": [
+        "Plus",
+        "Minus",
+        "R1",
+        "R2",
+        "R3",
+        "US"
+      ],
+      "description": "\u05e6\u05d9\u05d5\u05df \u05de\u05d5\u05e6\u05e2"
+    },
+    "focus_code": {
+      "type": "string",
+      "enum": [
+        "P",
+        "O",
+        "S",
+        "NotApplicable"
+      ],
+      "description": "\u05e7\u05d5\u05d3 \u05e4\u05d5\u05e7\u05d5\u05e1"
+    },
+    "explanation": {
+      "type": "string",
+      "description": "\u05d4\u05e1\u05d1\u05e8 \u05dc\u05e6\u05d9\u05d5\u05df"
+    },
+    "authority_level": {
+      "type": "string",
+      "enum": [
+        "LecturerCorrected",
+        "CourseManual",
+        "ValidationGuide",
+        "VerifiedExample",
+        "AmbiguousExample",
+        "ExcludedExample",
+        "SyntheticTrainingApproved"
+      ],
+      "description": "\u05e8\u05de\u05ea \u05d4\u05e1\u05de\u05db\u05d5\u05ea"
+    },
+    "source_reference": {
+      "type": "string",
+      "description": "\u05d4\u05e4\u05e0\u05d9\u05d4 \u05dc\u05de\u05e7\u05d5\u05e8"
+    },
+    "approved_for_ai": {
+      "type": "boolean",
+      "default": false,
+      "description": "\u05d4\u05d0\u05dd \u05de\u05d0\u05d5\u05e9\u05e8 \u05dc\u05e9\u05d9\u05de\u05d5\u05e9 \u05d1\u05d1\u05d9\u05e0\u05d4 \u05de\u05dc\u05d0\u05db\u05d5\u05ea\u05d9\u05ea \u05e9\u05dc \u05d4\u05de\u05e2\u05e8\u05db\u05ea"
+    },
+    "is_training_approved": {
+      "type": "boolean",
+      "default": false,
+      "description": "\u05d4\u05d0\u05dd \u05de\u05d0\u05d5\u05e9\u05e8 \u05dc\u05e9\u05d9\u05de\u05d5\u05e9 \u05d1\u05e1\u05d1\u05d9\u05d1\u05ea \u05dc\u05de\u05d9\u05d3\u05d4"
+    },
+    "training_source_type": {
+      "type": "string",
+      "enum": [
+        "Synthetic",
+        "ApprovedAnonymized"
+      ],
+      "default": "Synthetic",
+      "description": "\u05e1\u05d5\u05d2 \u05de\u05e7\u05d5\u05e8 \u05d3\u05d5\u05d2\u05de\u05ea \u05d4\u05dc\u05de\u05d9\u05d3\u05d4"
+    },
+    "training_example_key": {
+      "type": "string",
+      "description": "\u05de\u05e4\u05ea\u05d7 \u05d9\u05d9\u05d7\u05d5\u05d3\u05d9 \u05dc\u05d3\u05d5\u05d2\u05de\u05d4 (\u05dc\u05de\u05e0\u05d9\u05e2\u05ea \u05db\u05e4\u05d9\u05dc\u05d5\u05d9\u05d5\u05ea)"
+    },
+    "difficulty_level": {
+      "type": "string",
+      "enum": [
+        "Basic",
+        "Intermediate",
+        "Advanced"
+      ],
+      "description": "\u05e8\u05de\u05ea \u05e7\u05d5\u05e9\u05d9 \u05dc\u05ea\u05e8\u05d2\u05d5\u05dc"
+    },
+    "evidence_text": {
+      "type": "string",
+      "description": "\u05e8\u05d0\u05d9\u05d4 \u05de\u05ea\u05d5\u05da \u05d4\u05ea\u05e9\u05d5\u05d1\u05d4"
+    },
+    "teaching_point": {
+      "type": "string",
+      "description": "\u05e0\u05e7\u05d5\u05d3\u05ea \u05d4\u05dc\u05de\u05d9\u05d3\u05d4 \u05d4\u05e8\u05dc\u05d5\u05d5\u05e0\u05d8\u05d9\u05ea"
+    },
+    "ambiguity_note": {
+      "type": "string",
+      "description": "\u05d4\u05e2\u05e8\u05ea \u05e2\u05de\u05d9\u05de\u05d5\u05ea \u05d0\u05d5 \u05d7\u05dc\u05d5\u05e4\u05d5\u05ea"
+    },
+    "forbidden_inference": {
+      "type": "string",
+      "description": "\u05de\u05e1\u05e7\u05e0\u05d4 \u05e9\u05d0\u05d9\u05df \u05dc\u05d4\u05e1\u05d9\u05e7 \u05de\u05d4\u05ea\u05e9\u05d5\u05d1\u05d4"
+    },
+    "test_version": {
+      "type": "string",
+      "description": "\u05d2\u05e8\u05e1\u05ea \u05d4\u05de\u05d1\u05d7\u05df"
+    },
+    "pathology_flag_approved": {
+      "type": "boolean",
+      "default": false,
+      "description": "\u05d4\u05d0\u05dd \u05d4\u05d3\u05d5\u05d2\u05de\u05d4 \u05de\u05e1\u05d5\u05de\u05e0\u05ea \u05db\u05d3\u05d5\u05e8\u05e9\u05ea \u05d1\u05d3\u05d9\u05e7\u05d4 \u05de\u05e7\u05e6\u05d5\u05e2\u05d9\u05ea"
+    },
+    "active": {
+      "type": "boolean",
+      "default": true,
+      "description": "\u05d4\u05d0\u05dd \u05d4\u05d3\u05d5\u05d2\u05de\u05d4 \u05e4\u05e2\u05d9\u05dc\u05d4"
+    }
+  },
+  "required": [
+    "item_number",
+    "example_response"
+  ]
+}

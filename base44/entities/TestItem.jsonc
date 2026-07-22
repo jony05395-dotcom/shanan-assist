@@ -1,0 +1,47 @@
+{
+  "name": "TestItem",
+  "type": "object",
+  "properties": {
+    "test_version": {
+      "type": "string",
+      "description": "\u05d2\u05e8\u05e1\u05ea \u05d4\u05de\u05d1\u05d7\u05df"
+    },
+    "item_number": {
+      "type": "integer",
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05d4\u05e4\u05e8\u05d9\u05d8"
+    },
+    "sentence_stem": {
+      "type": "string",
+      "description": "\u05ea\u05d7\u05d9\u05dc\u05d9\u05ea \u05d4\u05de\u05e9\u05e4\u05d8"
+    },
+    "category_number": {
+      "type": "number",
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05d4\u05e7\u05d8\u05d2\u05d5\u05e8\u05d9\u05d4"
+    },
+    "category_name": {
+      "type": "string",
+      "description": "\u05e9\u05dd \u05d4\u05e7\u05d8\u05d2\u05d5\u05e8\u05d9\u05d4"
+    },
+    "quantitative_item": {
+      "type": "boolean",
+      "description": "\u05e4\u05e8\u05d9\u05d8 \u05db\u05de\u05d5\u05ea\u05d9"
+    },
+    "display_order": {
+      "type": "number",
+      "description": "\u05e1\u05d3\u05e8 \u05d4\u05e6\u05d2\u05d4"
+    },
+    "grammatical_person": {
+      "type": "string",
+      "description": "\u05d2\u05d5\u05e3 \u05d3\u05e7\u05d3\u05d5\u05e7\u05d9"
+    },
+    "time_orientation": {
+      "type": "string",
+      "description": "\u05d0\u05d5\u05e8\u05d9\u05d9\u05e0\u05d8\u05e6\u05d9\u05d4 \u05d6\u05de\u05e0\u05d9\u05ea"
+    }
+  },
+  "required": [
+    "test_version",
+    "item_number",
+    "sentence_stem"
+  ]
+}

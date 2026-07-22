@@ -1,0 +1,109 @@
+{
+  "name": "ScoringRule",
+  "type": "object",
+  "properties": {
+    "rule_code": {
+      "type": "string",
+      "description": "\u05e7\u05d5\u05d3 \u05d9\u05d9\u05d7\u05d5\u05d3\u05d9 \u05dc\u05db\u05dc\u05dc"
+    },
+    "rule_type": {
+      "type": "string",
+      "enum": [
+        "Category",
+        "FocusCode",
+        "Rejection",
+        "Unscorable",
+        "Pathology",
+        "Safety"
+      ],
+      "description": "\u05e1\u05d5\u05d2 \u05d4\u05db\u05dc\u05dc"
+    },
+    "category_number": {
+      "type": "number",
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05e7\u05d8\u05d2\u05d5\u05e8\u05d9\u05d4 (\u05d0\u05d5\u05e4\u05e6\u05d9\u05d5\u05e0\u05dc\u05d9)"
+    },
+    "title": {
+      "type": "string",
+      "description": "\u05db\u05d5\u05ea\u05e8\u05ea \u05d4\u05db\u05dc\u05dc"
+    },
+    "definition": {
+      "type": "string",
+      "description": "\u05d4\u05d2\u05d3\u05e8\u05d4 \u05de\u05dc\u05d0\u05d4"
+    },
+    "positive_criteria": {
+      "type": "string",
+      "description": "\u05e7\u05e8\u05d9\u05d8\u05e8\u05d9\u05d5\u05e0\u05d9\u05dd \u05d7\u05d9\u05d5\u05d1\u05d9\u05d9\u05dd"
+    },
+    "negative_criteria": {
+      "type": "string",
+      "description": "\u05e7\u05e8\u05d9\u05d8\u05e8\u05d9\u05d5\u05e0\u05d9\u05dd \u05e9\u05dc\u05d9\u05dc\u05d9\u05d9\u05dd"
+    },
+    "exclusions": {
+      "type": "string",
+      "description": "\u05d7\u05e8\u05d9\u05d2\u05d9\u05dd"
+    },
+    "source_authority": {
+      "type": "string",
+      "enum": [
+        "LecturerCorrection",
+        "CourseSlides",
+        "ValidationGuide",
+        "VerifiedProfessionalSource"
+      ],
+      "description": "\u05e8\u05de\u05ea \u05d4\u05e1\u05de\u05db\u05d5\u05ea"
+    },
+    "source_reference": {
+      "type": "string",
+      "description": "\u05d4\u05e4\u05e0\u05d9\u05d4 \u05dc\u05de\u05e7\u05d5\u05e8"
+    },
+    "active": {
+      "type": "boolean",
+      "default": true,
+      "description": "\u05d4\u05d0\u05dd \u05d4\u05db\u05dc\u05dc \u05e4\u05e2\u05d9\u05dc"
+    },
+    "deterministic_auto_apply": {
+      "type": "boolean",
+      "default": false,
+      "description": "\u05d4\u05d0\u05dd \u05e0\u05d9\u05ea\u05df \u05dc\u05d4\u05e4\u05e2\u05d9\u05dc \u05d0\u05d5\u05d8\u05d5\u05de\u05d8\u05d9\u05ea \u05dc\u05dc\u05d0 AI"
+    },
+    "deterministic_priority": {
+      "type": "number",
+      "description": "\u05e2\u05d3\u05d9\u05e4\u05d5\u05ea \u05d4\u05e4\u05e2\u05dc\u05d4 \u05d3\u05d8\u05e8\u05de\u05d9\u05e0\u05d9\u05e1\u05d8\u05d9\u05ea"
+    },
+    "deterministic_result_score": {
+      "type": "string",
+      "enum": [
+        "Plus",
+        "Minus",
+        "R1",
+        "R2",
+        "R3",
+        "US"
+      ],
+      "description": "\u05e6\u05d9\u05d5\u05df \u05ea\u05d5\u05e6\u05d0\u05d4 \u05d3\u05d8\u05e8\u05de\u05d9\u05e0\u05d9\u05e1\u05d8\u05d9\u05ea"
+    },
+    "deterministic_result_focus_code": {
+      "type": "string",
+      "enum": [
+        "P",
+        "O",
+        "S",
+        "NotApplicable"
+      ],
+      "description": "\u05e7\u05d5\u05d3 \u05e4\u05d5\u05e7\u05d5\u05e1 \u05ea\u05d5\u05e6\u05d0\u05d4 \u05d3\u05d8\u05e8\u05de\u05d9\u05e0\u05d9\u05e1\u05d8\u05d9\u05ea"
+    },
+    "deterministic_explanation_template": {
+      "type": "string",
+      "description": "\u05ea\u05d1\u05e0\u05d9\u05ea \u05d4\u05e1\u05d1\u05e8 \u05d3\u05d8\u05e8\u05de\u05d9\u05e0\u05d9\u05e1\u05d8\u05d9"
+    },
+    "deterministic_evidence_template": {
+      "type": "string",
+      "description": "\u05ea\u05d1\u05e0\u05d9\u05ea \u05e8\u05d0\u05d9\u05d4 \u05d3\u05d8\u05e8\u05de\u05d9\u05e0\u05d9\u05e1\u05d8\u05d9\u05ea"
+    }
+  },
+  "required": [
+    "rule_code",
+    "title",
+    "definition"
+  ]
+}

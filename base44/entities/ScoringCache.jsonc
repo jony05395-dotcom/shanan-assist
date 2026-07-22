@@ -1,0 +1,111 @@
+{
+  "name": "ScoringCache",
+  "type": "object",
+  "properties": {
+    "test_version": {
+      "type": "string",
+      "description": "Test version identifier"
+    },
+    "item_number": {
+      "type": "number",
+      "description": "Item number (1-40)"
+    },
+    "normalized_response_hash": {
+      "type": "string",
+      "description": "Hash of normalized response text (unique key per item)"
+    },
+    "normalized_response_text": {
+      "type": "string",
+      "description": "Normalized response text for reference"
+    },
+    "score": {
+      "type": "string",
+      "enum": [
+        "Plus",
+        "Minus",
+        "R1",
+        "R2",
+        "R3",
+        "US"
+      ],
+      "description": "Score result"
+    },
+    "focus_code": {
+      "type": "string",
+      "enum": [
+        "P",
+        "O",
+        "S",
+        "NotApplicable"
+      ],
+      "description": "Focus code result"
+    },
+    "pathology_flag": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether pathology was flagged"
+    },
+    "confidence": {
+      "type": "string",
+      "enum": [
+        "High",
+        "Medium",
+        "Low"
+      ],
+      "description": "Confidence level of the result"
+    },
+    "explanation": {
+      "type": "string",
+      "description": "Explanation for the score"
+    },
+    "source_type": {
+      "type": "string",
+      "enum": [
+        "LecturerExample",
+        "ApprovedExample",
+        "HumanApprovedAI",
+        "HumanOverride",
+        "DeterministicRule"
+      ],
+      "description": "Origin of this cache entry"
+    },
+    "source_record_id": {
+      "type": "string",
+      "description": "ID of the source record (example, review, etc)"
+    },
+    "source_authority": {
+      "type": "string",
+      "description": "Authority level of the source"
+    },
+    "reuse_allowed": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether this result can be reused for identical responses"
+    },
+    "times_reused": {
+      "type": "number",
+      "default": 0,
+      "description": "Number of times this cache entry has been reused"
+    },
+    "last_reused_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Last time this cache entry was reused"
+    },
+    "active": {
+      "type": "boolean",
+      "default": true,
+      "description": "Whether this cache entry is active"
+    }
+  },
+  "required": [
+    "test_version",
+    "item_number",
+    "normalized_response_hash",
+    "score",
+    "focus_code",
+    "confidence",
+    "source_type",
+    "source_authority"
+  ]
+}

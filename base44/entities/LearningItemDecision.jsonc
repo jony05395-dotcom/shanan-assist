@@ -1,0 +1,83 @@
+{
+  "name": "LearningItemDecision",
+  "type": "object",
+  "properties": {
+    "assessment_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05e2\u05e8\u05db\u05d4 (Learning)"
+    },
+    "response_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05ea\u05d2\u05d5\u05d1\u05d4"
+    },
+    "user_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05de\u05e9\u05ea\u05de\u05e9 (\u05d4\u05dc\u05d5\u05de\u05d3)"
+    },
+    "item_number": {
+      "type": "number",
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05e4\u05e8\u05d9\u05d8"
+    },
+    "category_number": {
+      "type": "number",
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05e7\u05d8\u05d2\u05d5\u05e8\u05d9\u05d4"
+    },
+    "learner_score": {
+      "type": "string",
+      "enum": [
+        "+",
+        "-",
+        "R",
+        "R1",
+        "R2",
+        "R3",
+        "US",
+        "Plus",
+        "Minus"
+      ],
+      "description": "\u05e6\u05d9\u05d5\u05df \u05d4\u05dc\u05d5\u05de\u05d3"
+    },
+    "learner_focus_code": {
+      "type": "string",
+      "enum": [
+        "P",
+        "O",
+        "S",
+        "NotApplicable"
+      ],
+      "description": "\u05e7\u05d5\u05d3 \u05e4\u05d5\u05e7\u05d5\u05e1 \u05e9\u05dc \u05d4\u05dc\u05d5\u05de\u05d3"
+    },
+    "learner_special_review_flag": {
+      "type": "boolean",
+      "default": false,
+      "description": "\u05d3\u05d2\u05dc \u05d1\u05d3\u05d9\u05e7\u05d4 \u05de\u05e7\u05e6\u05d5\u05e2\u05d9\u05ea"
+    },
+    "learner_reasoning": {
+      "type": "string",
+      "description": "\u05d4\u05e0\u05d9\u05de\u05d5\u05e7 \u05e9\u05dc \u05d4\u05dc\u05d5\u05de\u05d3"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Draft",
+        "Locked"
+      ],
+      "default": "Draft",
+      "description": "\u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05d4\u05db\u05e8\u05e2\u05d4"
+    },
+    "locked_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "\u05d6\u05de\u05df \u05e0\u05e2\u05d9\u05dc\u05d4"
+    }
+  },
+  "required": [
+    "assessment_id",
+    "response_id",
+    "user_id",
+    "item_number",
+    "category_number",
+    "learner_score",
+    "learner_reasoning"
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "name": "PilotEvaluation",
+  "type": "object",
+  "properties": {
+    "assessment_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05d4\u05e2\u05e8\u05db\u05d4"
+    },
+    "evaluator_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05de\u05e2\u05e8\u05d9\u05da"
+    },
+    "evaluation_version": {
+      "type": "string",
+      "description": "\u05d2\u05e8\u05e1\u05ea \u05de\u05e0\u05d2\u05e0\u05d5\u05df \u05d4\u05d4\u05e9\u05d5\u05d5\u05d0\u05d4"
+    },
+    "pilot_version": {
+      "type": "number",
+      "default": 1,
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05d2\u05e8\u05e1\u05ea \u05d4\u05e4\u05d9\u05d9\u05dc\u05d5\u05d8 \u05dc\u05e6\u05d5\u05e8\u05da \u05e0\u05d9\u05d4\u05d5\u05dc \u05d4\u05d9\u05e1\u05d8\u05d5\u05e8\u05d9\u05d4"
+    },
+    "snapshot_type": {
+      "type": "string",
+      "enum": [
+        "InitialBaseline",
+        "RefreshedComparison"
+      ],
+      "default": "RefreshedComparison",
+      "description": "\u05e1\u05d5\u05d2 \u05d4\u05e6\u05d9\u05dc\u05d5\u05dd: \u05d1\u05e1\u05d9\u05e1 \u05e8\u05d0\u05e9\u05d5\u05e0\u05d9 (\u05dc\u05e4\u05e0\u05d9 \u05e9\u05d9\u05e0\u05d5\u05d9\u05d9 \u05de\u05e2\u05e8\u05d9\u05da) \u05d0\u05d5 \u05d4\u05e9\u05d5\u05d5\u05d0\u05d4 \u05de\u05e2\u05d5\u05d3\u05db\u05e0\u05ea"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Active",
+        "Frozen",
+        "Superseded"
+      ],
+      "default": "Active",
+      "description": "\u05de\u05e6\u05d1 \u05d4\u05d2\u05e8\u05e1\u05d4"
+    },
+    "frozen_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "\u05d6\u05de\u05df \u05d4\u05e7\u05e4\u05d0\u05ea \u05d4\u05d1\u05e1\u05d9\u05e1"
+    },
+    "frozen_by_user_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05de\u05e9\u05ea\u05de\u05e9 \u05e9\u05d4\u05e7\u05e4\u05d9\u05d0 \u05d0\u05ea \u05d4\u05d1\u05e1\u05d9\u05e1"
+    },
+    "based_on_scoring_run_id": {
+      "type": "string",
+      "description": "\u05d4\u05e4\u05e0\u05d9\u05d4 \u05dc\u05d4\u05e8\u05e6\u05ea \u05d4\u05e6\u05d9\u05d9\u05e0\u05d5\u05df \u05d4\u05e8\u05dc\u05d5\u05d5\u05e0\u05d8\u05d9\u05ea"
+    },
+    "total_items": {
+      "type": "number",
+      "description": "\u05e1\u05da \u05d4\u05db\u05dc \u05e4\u05e8\u05d9\u05d8\u05d9\u05dd \u05db\u05de\u05d5\u05ea\u05d9\u05d9\u05dd"
+    },
+    "finalized_by_professional_count": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05e4\u05e8\u05d9\u05d8\u05d9\u05dd \u05e9\u05d4\u05d5\u05db\u05e8\u05e2\u05d5 \u05e1\u05d5\u05e4\u05d9\u05ea \u05e2\u05dc \u05d9\u05d3\u05d9 \u05d4\u05de\u05e2\u05e8\u05d9\u05da"
+    },
+    "comparable_items": {
+      "type": "number",
+      "description": "\u05e4\u05e8\u05d9\u05d8\u05d9\u05dd \u05dc\u05d4\u05e9\u05d5\u05d5\u05d0\u05d4 (AI + \u05d4\u05d7\u05dc\u05d8\u05d4 \u05d0\u05e0\u05d5\u05e9\u05d9\u05ea)"
+    },
+    "not_comparable_no_proposal_count": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05e4\u05e8\u05d9\u05d8\u05d9\u05dd \u05d9\u05d3\u05e0\u05d9\u05d9\u05dd \u05dc\u05dc\u05d0 \u05d4\u05e6\u05e2\u05ea AI"
+    },
+    "not_comparable_technical_failure_count": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05e4\u05e8\u05d9\u05d8\u05d9\u05dd \u05e9\u05e0\u05db\u05e9\u05dc\u05d5 \u05d8\u05db\u05e0\u05d9\u05ea \u05d5\u05dc\u05d0 \u05d4\u05d5\u05e9\u05dc\u05de\u05d5 \u05d9\u05d3\u05e0\u05d9\u05ea"
+    },
+    "exact_score_agreements": {
+      "type": "number",
+      "description": "\u05d4\u05e1\u05db\u05de\u05d5\u05ea \u05de\u05d3\u05d5\u05d9\u05e7\u05d5\u05ea \u05d1\u05e6\u05d9\u05d5\u05df"
+    },
+    "score_agreement_percentage": {
+      "type": "number",
+      "description": "\u05d0\u05d7\u05d5\u05d6 \u05d4\u05e1\u05db\u05de\u05ea \u05e6\u05d9\u05d5\u05df (\u05de\u05ea\u05d5\u05da \u05e4\u05e8\u05d9\u05d8\u05d9\u05dd \u05d1\u05e0\u05d9 \u05d4\u05e9\u05d5\u05d5\u05d0\u05d4)"
+    },
+    "focus_code_comparable_items": {
+      "type": "number",
+      "description": "\u05e4\u05e8\u05d9\u05d8\u05d9\u05dd \u05d1\u05e0\u05d9 \u05d4\u05e9\u05d5\u05d5\u05d0\u05d4 \u05dc\u05e4\u05d5\u05e7\u05d5\u05e1"
+    },
+    "focus_code_agreements": {
+      "type": "number",
+      "description": "\u05d4\u05e1\u05db\u05de\u05d5\u05ea \u05e7\u05d5\u05d3 \u05e4\u05d5\u05e7\u05d5\u05e1"
+    },
+    "focus_code_agreement_percentage": {
+      "type": "number",
+      "description": "\u05d0\u05d7\u05d5\u05d6 \u05d4\u05e1\u05db\u05de\u05ea \u05e4\u05d5\u05e7\u05d5\u05e1"
+    },
+    "ai_high_confidence_errors": {
+      "type": "number",
+      "default": 0
+    },
+    "ai_medium_confidence_errors": {
+      "type": "number",
+      "default": 0
+    },
+    "ai_low_confidence_errors": {
+      "type": "number",
+      "default": 0
+    },
+    "accepted_without_change": {
+      "type": "number",
+      "default": 0
+    },
+    "overridden_items": {
+      "type": "number",
+      "default": 0
+    },
+    "unresolved_items": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05e4\u05e8\u05d9\u05d8\u05d9\u05dd \u05dc\u05dc\u05d0 \u05d4\u05d7\u05dc\u05d8\u05ea \u05de\u05e2\u05e8\u05d9\u05da (\u05d8\u05db\u05e0\u05d9 \u05d1\u05dc\u05d1\u05d3)"
+    },
+    "pending_review_items": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05e4\u05e8\u05d9\u05d8\u05d9\u05dd \u05d4\u05de\u05de\u05ea\u05d9\u05e0\u05d9\u05dd \u05dc\u05d4\u05db\u05e8\u05e2\u05ea \u05de\u05e2\u05e8\u05d9\u05da"
+    },
+    "category_comparison_json": {
+      "type": "string",
+      "description": "\u05d4\u05e9\u05d5\u05d5\u05d0\u05d4 \u05dc\u05e4\u05d9 \u05e7\u05d8\u05d2\u05d5\u05e8\u05d9\u05d4 (JSON)"
+    },
+    "error_type_counts_json": {
+      "type": "string",
+      "description": "\u05e1\u05e4\u05d9\u05e8\u05ea \u05e9\u05d2\u05d9\u05d0\u05d5\u05ea \u05dc\u05e4\u05d9 \u05e1\u05d5\u05d2 (JSON)"
+    },
+    "evaluator_summary": {
+      "type": "string",
+      "description": "\u05e1\u05d9\u05db\u05d5\u05dd \u05d4\u05de\u05e2\u05e8\u05d9\u05da"
+    }
+  },
+  "required": [
+    "assessment_id"
+  ]
+}

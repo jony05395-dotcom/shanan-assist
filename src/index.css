@@ -1,0 +1,219 @@
+@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* ── Dark Premium Palette (default) ── */
+    --background: 222 20% 8%;
+    --foreground: 215 20% 92%;
+    --card: 222 18% 11%;
+    --card-foreground: 215 20% 92%;
+    --popover: 222 18% 11%;
+    --popover-foreground: 215 20% 92%;
+
+    /* Vivid indigo primary */
+    --primary: 232 80% 62%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 222 16% 18%;
+    --secondary-foreground: 215 18% 80%;
+
+    --muted: 222 16% 14%;
+    --muted-foreground: 215 14% 54%;
+
+    --accent: 222 20% 20%;
+    --accent-foreground: 232 70% 72%;
+
+    --destructive: 0 65% 55%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 222 16% 18%;
+    --input: 222 16% 16%;
+    --ring: 232 80% 62%;
+
+    /* Charts — vivid spectrum */
+    --chart-1: 232 80% 62%;
+    --chart-2: 175 65% 48%;
+    --chart-3: 262 60% 62%;
+    --chart-4: 43 80% 58%;
+    --chart-5: 22 85% 60%;
+
+    --radius: 0.6rem;
+
+    /* Typography */
+    --font-heading: 'Heebo', ui-sans-serif, system-ui, sans-serif;
+    --font-body: 'Heebo', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Heebo', ui-sans-serif, system-ui, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+    /* Sidebar — deepest level */
+    --sidebar-background: 222 22% 6%;
+    --sidebar-foreground: 215 18% 80%;
+    --sidebar-primary: 232 80% 62%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 222 18% 13%;
+    --sidebar-accent-foreground: 215 18% 88%;
+    --sidebar-border: 222 18% 14%;
+    --sidebar-ring: 232 75% 58%;
+
+    /* Semantic extras */
+    --warning: 38 90% 54%;
+    --warning-foreground: 38 40% 10%;
+    --success: 150 60% 42%;
+    --success-foreground: 0 0% 100%;
+    --info: 200 70% 52%;
+    --info-foreground: 0 0% 100%;
+
+    /* Surface elevation helpers */
+    --surface-1: 222 18% 13%;
+    --surface-2: 222 18% 16%;
+    --surface-3: 222 18% 20%;
+  }
+
+  /* Light mode override — kept but not default */
+  .light {
+    --background: 210 20% 98%;
+    --foreground: 215 25% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 15%;
+    --primary: 232 70% 46%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 210 20% 94%;
+    --secondary-foreground: 215 25% 25%;
+    --muted: 210 18% 95%;
+    --muted-foreground: 215 15% 50%;
+    --accent: 210 30% 90%;
+    --accent-foreground: 232 60% 35%;
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 214 20% 88%;
+    --input: 214 20% 88%;
+    --ring: 232 70% 46%;
+    --sidebar-background: 222 22% 12%;
+    --sidebar-foreground: 215 18% 88%;
+    --sidebar-primary: 232 70% 65%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 222 18% 18%;
+    --sidebar-accent-foreground: 215 18% 88%;
+    --sidebar-border: 222 18% 20%;
+    --sidebar-ring: 232 70% 58%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --success: 142 71% 35%;
+    --success-foreground: 0 0% 100%;
+    --info: 213 45% 42%;
+    --info-foreground: 0 0% 100%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    direction: rtl;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+    direction: rtl;
+    font-feature-settings: "kern" 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* ── Premium component layer ── */
+@layer components {
+  /* Glass-surface card */
+  .card-glass {
+    @apply bg-card border border-border rounded-xl shadow-xl;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.32), 0 1px 4px rgba(0,0,0,0.2);
+  }
+
+  /* Elevated panel — slightly brighter than card */
+  .panel-elevated {
+    background: hsl(var(--surface-2));
+    @apply border border-border rounded-xl;
+  }
+
+  /* Inset surface */
+  .surface-inset {
+    background: hsl(var(--surface-1));
+    @apply border border-border rounded-lg;
+  }
+
+  /* Premium primary button glow */
+  .btn-primary-glow {
+    @apply bg-primary text-primary-foreground rounded-lg font-semibold;
+    box-shadow: 0 0 16px hsl(var(--primary) / 0.35);
+    transition: box-shadow 0.2s ease, transform 0.1s ease;
+  }
+  .btn-primary-glow:hover {
+    box-shadow: 0 0 24px hsl(var(--primary) / 0.5);
+    transform: translateY(-1px);
+  }
+
+  /* Section header separator */
+  .section-header {
+    @apply flex items-center gap-3 pb-3 mb-4 border-b border-border;
+  }
+
+  /* Status chip base */
+  .status-chip {
+    @apply inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold border;
+  }
+
+  /* Table premium style */
+  .table-premium thead tr {
+    @apply border-b-2 border-border;
+    background: hsl(var(--surface-1));
+  }
+  .table-premium thead th {
+    @apply px-4 py-3 text-right text-xs font-semibold text-muted-foreground tracking-widest uppercase;
+  }
+  .table-premium tbody tr {
+    @apply border-b border-border transition-colors;
+  }
+  .table-premium tbody tr:hover {
+    background: hsl(var(--surface-2));
+  }
+  .table-premium tbody td {
+    @apply px-4 py-3;
+  }
+
+  /* Subtle scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: hsl(var(--background));
+  }
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--border));
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--muted-foreground) / 0.5);
+  }
+}
+
+/* RTL Utilities */
+.rtl-table th,
+.rtl-table td {
+  text-align: right;
+}
+
+/* Premium focus rings */
+@layer utilities {
+  .focus-ring {
+    @apply focus:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 focus-visible:ring-offset-background;
+  }
+}

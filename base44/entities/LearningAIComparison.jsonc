@@ -1,0 +1,112 @@
+{
+  "name": "LearningAIComparison",
+  "type": "object",
+  "properties": {
+    "assessment_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05d4\u05e2\u05e8\u05db\u05d4"
+    },
+    "user_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05de\u05e9\u05ea\u05de\u05e9 (\u05d4\u05dc\u05d5\u05de\u05d3)"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "NotStarted",
+        "Running",
+        "Completed",
+        "Failed"
+      ],
+      "default": "NotStarted",
+      "description": "\u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05e9\u05d5\u05d5\u05d0\u05ea \u05d4-AI"
+    },
+    "ai_model": {
+      "type": "string",
+      "description": "\u05e9\u05dd \u05d4\u05de\u05d5\u05d3\u05dc \u05e9\u05e9\u05d9\u05de\u05e9 \u05dc\u05e6\u05d9\u05d9\u05e0\u05d5\u05df"
+    },
+    "prompt_version": {
+      "type": "string",
+      "description": "\u05d2\u05e8\u05e1\u05ea \u05d4\u05e4\u05e8\u05d5\u05de\u05e4\u05d8"
+    },
+    "completed_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "\u05d6\u05de\u05df \u05e1\u05d9\u05d5\u05dd \u05d4\u05d4\u05e9\u05d5\u05d5\u05d0\u05d4"
+    },
+    "learner_decision_count": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05d4\u05db\u05e8\u05e2\u05d5\u05ea \u05d4\u05dc\u05d5\u05de\u05d3"
+    },
+    "ai_result_count": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05ea\u05d5\u05e6\u05d0\u05d5\u05ea \u05d4-AI"
+    },
+    "comparable_items_count": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05e4\u05e8\u05d9\u05d8\u05d9\u05dd \u05d1\u05e0\u05d9 \u05d4\u05e9\u05d5\u05d5\u05d0\u05d4"
+    },
+    "score_match_count": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05d4\u05ea\u05d0\u05de\u05d5\u05ea \u05e6\u05d9\u05d5\u05df \u05de\u05d3\u05d5\u05d9\u05e7\u05d5\u05ea"
+    },
+    "score_partial_match_count": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05d4\u05ea\u05d0\u05de\u05d5\u05ea \u05e6\u05d9\u05d5\u05df \u05d7\u05dc\u05e7\u05d9\u05d5\u05ea"
+    },
+    "score_mismatch_count": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05d0\u05d9-\u05d4\u05ea\u05d0\u05de\u05d5\u05ea \u05e6\u05d9\u05d5\u05df"
+    },
+    "focus_match_count": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05d4\u05ea\u05d0\u05de\u05d5\u05ea \u05e7\u05d5\u05d3 \u05e4\u05d5\u05e7\u05d5\u05e1"
+    },
+    "focus_mismatch_count": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05d0\u05d9-\u05d4\u05ea\u05d0\u05de\u05d5\u05ea \u05e7\u05d5\u05d3 \u05e4\u05d5\u05e7\u05d5\u05e1"
+    },
+    "pathology_flag_match_count": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05d4\u05ea\u05d0\u05de\u05d5\u05ea \u05d3\u05d2\u05dc \u05e4\u05ea\u05d5\u05dc\u05d5\u05d2\u05d9\u05d4"
+    },
+    "pathology_flag_mismatch_count": {
+      "type": "number",
+      "default": 0,
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05d0\u05d9-\u05d4\u05ea\u05d0\u05de\u05d5\u05ea \u05d3\u05d2\u05dc \u05e4\u05ea\u05d5\u05dc\u05d5\u05d2\u05d9\u05d4"
+    },
+    "category_breakdown_json": {
+      "type": "string",
+      "description": "\u05e4\u05d9\u05dc\u05d5\u05d7 \u05dc\u05e4\u05d9 \u05e7\u05d8\u05d2\u05d5\u05e8\u05d9\u05d4 (JSON)"
+    },
+    "item_comparison_json": {
+      "type": "string",
+      "description": "\u05e1\u05d9\u05db\u05d5\u05dd \u05e7\u05d5\u05de\u05e4\u05e7\u05d8\u05d9 \u05e9\u05dc \u05d4\u05d4\u05e9\u05d5\u05d5\u05d0\u05d4 (JSON) \u2014 \u05e0\u05ea\u05d5\u05e0\u05d9 \u05e4\u05d9\u05e8\u05d5\u05d8 \u05de\u05dc\u05d0\u05d9\u05dd \u05e0\u05e9\u05de\u05e8\u05d9\u05dd \u05d1\u05e7\u05d5\u05d1\u05e5 \u05d3\u05e8\u05da item_comparison_file_url"
+    },
+    "item_comparison_file_url": {
+      "type": "string",
+      "description": "\u05db\u05ea\u05d5\u05d1\u05ea \u05e7\u05d5\u05d1\u05e5 \u05d4\u05e4\u05d9\u05e8\u05d5\u05d8 \u05d4\u05de\u05dc\u05d0 \u05e9\u05dc \u05d4\u05d4\u05e9\u05d5\u05d5\u05d0\u05d4 (UploadFile)"
+    },
+    "summary_text": {
+      "type": "string",
+      "description": "\u05e1\u05d9\u05db\u05d5\u05dd \u05dc\u05de\u05d9\u05d3\u05d4 \u05db\u05dc\u05dc\u05d9"
+    },
+    "error_message": {
+      "type": "string",
+      "description": "\u05d4\u05d5\u05d3\u05e2\u05ea \u05e9\u05d2\u05d9\u05d0\u05d4 \u05d0\u05dd \u05e0\u05db\u05e9\u05dc"
+    }
+  },
+  "required": [
+    "assessment_id",
+    "user_id"
+  ]
+}

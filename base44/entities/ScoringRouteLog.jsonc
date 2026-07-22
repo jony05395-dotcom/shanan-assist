@@ -1,0 +1,89 @@
+{
+  "name": "ScoringRouteLog",
+  "type": "object",
+  "properties": {
+    "assessment_id": {
+      "type": "string",
+      "description": "Assessment ID"
+    },
+    "response_id": {
+      "type": "string",
+      "description": "Response ID"
+    },
+    "item_number": {
+      "type": "number",
+      "description": "Item number"
+    },
+    "route_type": {
+      "type": "string",
+      "enum": [
+        "BlankDeterministic",
+        "ExactApprovedExample",
+        "ValidatedCache",
+        "DeterministicRule",
+        "AIRequired",
+        "HumanReviewRequired"
+      ],
+      "description": "Which routing path was taken"
+    },
+    "normalized_response_hash": {
+      "type": "string",
+      "description": "Hash of the normalized response"
+    },
+    "matched_example_id": {
+      "type": "string",
+      "description": "ID of matched ScoringExample if applicable"
+    },
+    "matched_cache_id": {
+      "type": "string",
+      "description": "ID of matched ScoringCache if applicable"
+    },
+    "deterministic_rule_code": {
+      "type": "string",
+      "description": "Code of the deterministic rule applied"
+    },
+    "ai_call_required": {
+      "type": "boolean",
+      "description": "Whether AI call is required for this item"
+    },
+    "ai_call_performed": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether AI call was actually performed"
+    },
+    "result_score": {
+      "type": "string",
+      "enum": [
+        "Plus",
+        "Minus",
+        "R1",
+        "R2",
+        "R3",
+        "US"
+      ],
+      "description": "Score result if resolved"
+    },
+    "result_focus_code": {
+      "type": "string",
+      "enum": [
+        "P",
+        "O",
+        "S",
+        "NotApplicable"
+      ],
+      "description": "Focus code result if resolved"
+    },
+    "explanation": {
+      "type": "string",
+      "description": "Explanation of the routing decision"
+    }
+  },
+  "required": [
+    "assessment_id",
+    "item_number",
+    "route_type",
+    "normalized_response_hash",
+    "ai_call_required",
+    "explanation"
+  ]
+}

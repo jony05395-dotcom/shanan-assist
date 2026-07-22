@@ -1,0 +1,138 @@
+{
+  "name": "LearningItemComparison",
+  "type": "object",
+  "properties": {
+    "assessment_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05e2\u05e8\u05db\u05d4"
+    },
+    "learning_item_decision_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05db\u05e8\u05e2\u05ea \u05d4\u05dc\u05d5\u05de\u05d3"
+    },
+    "ai_scoring_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05e6\u05d9\u05d9\u05e0\u05d5\u05df AI"
+    },
+    "item_number": {
+      "type": "number",
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05e4\u05e8\u05d9\u05d8"
+    },
+    "category_number": {
+      "type": "number",
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05e7\u05d8\u05d2\u05d5\u05e8\u05d9\u05d4"
+    },
+    "learner_score": {
+      "type": "string",
+      "enum": [
+        "Plus",
+        "Minus",
+        "R1",
+        "R2",
+        "R3",
+        "US"
+      ],
+      "description": "\u05e6\u05d9\u05d5\u05df \u05d4\u05dc\u05d5\u05de\u05d3"
+    },
+    "learner_focus_code": {
+      "type": "string",
+      "enum": [
+        "P",
+        "O",
+        "S",
+        "NotApplicable"
+      ],
+      "description": "\u05e7\u05d5\u05d3 \u05e4\u05d5\u05e7\u05d5\u05e1 \u05e9\u05dc \u05d4\u05dc\u05d5\u05de\u05d3"
+    },
+    "learner_special_review_flag": {
+      "type": "boolean",
+      "description": "\u05d3\u05d2\u05dc \u05d1\u05d3\u05d9\u05e7\u05d4 \u05e9\u05dc \u05d4\u05dc\u05d5\u05de\u05d3"
+    },
+    "learner_reasoning": {
+      "type": "string",
+      "description": "\u05d4\u05e0\u05d9\u05de\u05d5\u05e7 \u05e9\u05dc \u05d4\u05dc\u05d5\u05de\u05d3"
+    },
+    "ai_score": {
+      "type": "string",
+      "enum": [
+        "Plus",
+        "Minus",
+        "R1",
+        "R2",
+        "R3",
+        "US"
+      ],
+      "description": "\u05e6\u05d9\u05d5\u05df \u05d4\u05de\u05e2\u05e8\u05db\u05ea"
+    },
+    "ai_focus_code": {
+      "type": "string",
+      "enum": [
+        "P",
+        "O",
+        "S",
+        "NotApplicable"
+      ],
+      "description": "\u05e7\u05d5\u05d3 \u05e4\u05d5\u05e7\u05d5\u05e1 \u05e9\u05dc \u05d4\u05de\u05e2\u05e8\u05db\u05ea"
+    },
+    "ai_special_review_flag": {
+      "type": "boolean",
+      "description": "\u05d3\u05d2\u05dc \u05d1\u05d3\u05d9\u05e7\u05d4 \u05e9\u05dc \u05d4\u05de\u05e2\u05e8\u05db\u05ea"
+    },
+    "ai_confidence": {
+      "type": "string",
+      "enum": [
+        "High",
+        "Medium",
+        "Low"
+      ],
+      "description": "\u05e8\u05de\u05ea \u05d1\u05d9\u05d8\u05d7\u05d5\u05df \u05e9\u05dc \u05d4\u05de\u05e2\u05e8\u05db\u05ea"
+    },
+    "ai_explanation": {
+      "type": "string",
+      "description": "\u05d4\u05e1\u05d1\u05e8 \u05e9\u05dc \u05d4\u05de\u05e2\u05e8\u05db\u05ea"
+    },
+    "ai_evidence": {
+      "type": "string",
+      "description": "\u05e8\u05d0\u05d9\u05d5\u05ea \u05e9\u05d6\u05d9\u05d4\u05ea\u05d4 \u05d4\u05de\u05e2\u05e8\u05db\u05ea"
+    },
+    "ai_prompt_version": {
+      "type": "string",
+      "description": "\u05d2\u05e8\u05e1\u05ea \u05d4\u05e4\u05e8\u05d5\u05de\u05e4\u05d8 \u05d4\u05de\u05e9\u05de\u05e9\u05ea"
+    },
+    "score_agreement_status": {
+      "type": "string",
+      "enum": [
+        "ExactAgreement",
+        "PartialAgreement",
+        "Disagreement",
+        "NotComparable",
+        "TechnicalFailure"
+      ],
+      "description": "\u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05e1\u05db\u05de\u05d4 \u05e2\u05dc \u05e6\u05d9\u05d5\u05df"
+    },
+    "focus_agreement_status": {
+      "type": "string",
+      "enum": [
+        "ExactAgreement",
+        "PartialAgreement",
+        "Disagreement",
+        "NotComparable"
+      ],
+      "description": "\u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05e1\u05db\u05de\u05d4 \u05e2\u05dc \u05e4\u05d5\u05e7\u05d5\u05e1"
+    },
+    "special_flag_agreement_status": {
+      "type": "string",
+      "enum": [
+        "Agree",
+        "Disagree",
+        "NotComparable"
+      ],
+      "description": "\u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05e1\u05db\u05de\u05d4 \u05e2\u05dc \u05d3\u05d2\u05dc \u05d1\u05d3\u05d9\u05e7\u05d4"
+    }
+  },
+  "required": [
+    "assessment_id",
+    "item_number",
+    "category_number"
+  ]
+}

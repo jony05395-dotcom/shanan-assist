@@ -1,0 +1,28 @@
+{
+  "name": "User",
+  "type": "object",
+  "properties": {
+    "role": {
+      "type": "string",
+      "enum": [
+        "admin",
+        "user"
+      ],
+      "description": "The role of the user in the app"
+    },
+    "app_role": {
+      "type": "string",
+      "enum": [
+        "learner",
+        "professional",
+        "instructor",
+        "admin"
+      ],
+      "default": "learner",
+      "description": "The user's role within the application (learner, professional, instructor, or admin)"
+    }
+  },
+  "required": [
+    "role"
+  ]
+}

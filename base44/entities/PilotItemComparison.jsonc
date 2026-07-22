@@ -1,0 +1,144 @@
+{
+  "name": "PilotItemComparison",
+  "type": "object",
+  "properties": {
+    "pilot_evaluation_id": {
+      "type": "string",
+      "description": "Reference to PilotEvaluation"
+    },
+    "assessment_id": {
+      "type": "string",
+      "description": "Reference to Assessment"
+    },
+    "item_number": {
+      "type": "number",
+      "description": "Item number (1-40)"
+    },
+    "category_number": {
+      "type": "number",
+      "description": "Category number"
+    },
+    "test_item_id": {
+      "type": "string",
+      "description": "Reference to TestItem, optional"
+    },
+    "response_id": {
+      "type": "string",
+      "description": "Reference to Response, optional"
+    },
+    "ai_scoring_id": {
+      "type": "string",
+      "description": "Reference to AIScoring, optional"
+    },
+    "scoring_review_id": {
+      "type": "string",
+      "description": "Reference to ScoringReview, optional"
+    },
+    "sentence_stem": {
+      "type": "string",
+      "description": "Test item sentence stem"
+    },
+    "response_text": {
+      "type": "string",
+      "description": "Subject's response text"
+    },
+    "ai_score": {
+      "type": "string",
+      "enum": [
+        "Plus",
+        "Minus",
+        "R1",
+        "R2",
+        "R3",
+        "US"
+      ],
+      "description": "AI proposed score"
+    },
+    "ai_focus_code": {
+      "type": "string",
+      "enum": [
+        "P",
+        "O",
+        "S",
+        "NotApplicable"
+      ],
+      "description": "AI focus code"
+    },
+    "ai_confidence": {
+      "type": "string",
+      "enum": [
+        "High",
+        "Medium",
+        "Low"
+      ],
+      "description": "AI confidence level"
+    },
+    "ai_explanation": {
+      "type": "string",
+      "description": "AI explanation for score"
+    },
+    "ai_prompt_version": {
+      "type": "string",
+      "description": "Prompt version used for AI scoring"
+    },
+    "human_final_score": {
+      "type": "string",
+      "enum": [
+        "Plus",
+        "Minus",
+        "R1",
+        "R2",
+        "R3",
+        "US"
+      ],
+      "description": "Human-reviewed final score"
+    },
+    "human_final_focus_code": {
+      "type": "string",
+      "enum": [
+        "P",
+        "O",
+        "S",
+        "NotApplicable"
+      ],
+      "description": "Human-reviewed focus code"
+    },
+    "review_status": {
+      "type": "string",
+      "enum": [
+        "Pending",
+        "Accepted",
+        "Overridden",
+        "\u05de\u05de\u05ea\u05d9\u05df \u05dc\u05d1\u05e7\u05e8\u05ea \u05de\u05e2\u05e8\u05d9\u05da"
+      ],
+      "description": "Status of human review"
+    },
+    "agreement_status": {
+      "type": "string",
+      "enum": [
+        "ExactAgreement",
+        "PartialAgreement",
+        "Disagreement",
+        "PendingReview",
+        "TechnicalFailure",
+        "NotComparable"
+      ],
+      "description": "AI vs human agreement status"
+    },
+    "error_category": {
+      "type": "string",
+      "description": "Category of error if applicable"
+    },
+    "evaluator_comment": {
+      "type": "string",
+      "description": "Evaluator notes for this item"
+    }
+  },
+  "required": [
+    "pilot_evaluation_id",
+    "assessment_id",
+    "item_number",
+    "category_number",
+    "agreement_status"
+  ]
+}

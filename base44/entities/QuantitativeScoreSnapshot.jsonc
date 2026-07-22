@@ -1,0 +1,213 @@
+{
+  "name": "QuantitativeScoreSnapshot",
+  "type": "object",
+  "properties": {
+    "assessment_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05d4\u05e2\u05e8\u05db\u05d4"
+    },
+    "calculation_version": {
+      "type": "string",
+      "default": "0.2C",
+      "description": "\u05d2\u05e8\u05e1\u05ea \u05d4\u05de\u05e0\u05d5\u05e2 \u05d4\u05d7\u05d9\u05e9\u05d5\u05d1\u05d9"
+    },
+    "calculation_status": {
+      "type": "string",
+      "enum": [
+        "Provisional",
+        "Finalized"
+      ],
+      "description": "\u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05d7\u05d9\u05e9\u05d5\u05d1"
+    },
+    "source_timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "\u05d6\u05de\u05df \u05d1\u05d9\u05e6\u05d5\u05e2 \u05d4\u05d7\u05d9\u05e9\u05d5\u05d1"
+    },
+    "category_1_positive": {
+      "type": "number",
+      "description": "\u05e7\u05d8\u05d2\u05d5\u05e8\u05d9\u05d4 1 \u2014 \u05de\u05e1\u05e4\u05e8 \u05d7\u05d9\u05d5\u05d1\u05d9\u05d5\u05ea"
+    },
+    "category_1_negative": {
+      "type": "number",
+      "description": "\u05e7\u05d8\u05d2\u05d5\u05e8\u05d9\u05d4 1 \u2014 \u05de\u05e1\u05e4\u05e8 \u05e9\u05dc\u05d9\u05dc\u05d9\u05d5\u05ea"
+    },
+    "category_1_r1": {
+      "type": "number",
+      "description": "\u05e7\u05d8\u05d2\u05d5\u05e8\u05d9\u05d4 1 \u2014 \u05de\u05e1\u05e4\u05e8 R1"
+    },
+    "category_1_r2": {
+      "type": "number",
+      "description": "\u05e7\u05d8\u05d2\u05d5\u05e8\u05d9\u05d4 1 \u2014 \u05de\u05e1\u05e4\u05e8 R2"
+    },
+    "category_1_r3": {
+      "type": "number",
+      "description": "\u05e7\u05d8\u05d2\u05d5\u05e8\u05d9\u05d4 1 \u2014 \u05de\u05e1\u05e4\u05e8 R3"
+    },
+    "category_1_us": {
+      "type": "number",
+      "description": "\u05e7\u05d8\u05d2\u05d5\u05e8\u05d9\u05d4 1 \u2014 \u05de\u05e1\u05e4\u05e8 US"
+    },
+    "category_1_p": {
+      "type": "number",
+      "description": "\u05e7\u05d8\u05d2\u05d5\u05e8\u05d9\u05d4 1 \u2014 \u05de\u05e1\u05e4\u05e8 P"
+    },
+    "category_1_o": {
+      "type": "number",
+      "description": "\u05e7\u05d8\u05d2\u05d5\u05e8\u05d9\u05d4 1 \u2014 \u05de\u05e1\u05e4\u05e8 O"
+    },
+    "category_1_s": {
+      "type": "number",
+      "description": "\u05e7\u05d8\u05d2\u05d5\u05e8\u05d9\u05d4 1 \u2014 \u05de\u05e1\u05e4\u05e8 S"
+    },
+    "category_2_positive": {
+      "type": "number"
+    },
+    "category_2_negative": {
+      "type": "number"
+    },
+    "category_2_r1": {
+      "type": "number"
+    },
+    "category_2_r2": {
+      "type": "number"
+    },
+    "category_2_r3": {
+      "type": "number"
+    },
+    "category_2_us": {
+      "type": "number"
+    },
+    "category_2_p": {
+      "type": "number"
+    },
+    "category_2_o": {
+      "type": "number"
+    },
+    "category_2_s": {
+      "type": "number"
+    },
+    "category_3_positive": {
+      "type": "number"
+    },
+    "category_3_negative": {
+      "type": "number"
+    },
+    "category_3_r1": {
+      "type": "number"
+    },
+    "category_3_r2": {
+      "type": "number"
+    },
+    "category_3_r3": {
+      "type": "number"
+    },
+    "category_3_us": {
+      "type": "number"
+    },
+    "category_4_positive": {
+      "type": "number"
+    },
+    "category_4_negative": {
+      "type": "number"
+    },
+    "category_4_r1": {
+      "type": "number"
+    },
+    "category_4_r2": {
+      "type": "number"
+    },
+    "category_4_r3": {
+      "type": "number"
+    },
+    "category_4_us": {
+      "type": "number"
+    },
+    "total_positive": {
+      "type": "number",
+      "description": "\u05e1\u05da \u05d4\u05db\u05dc \u05d7\u05d9\u05d5\u05d1\u05d9\u05d5\u05ea"
+    },
+    "total_negative": {
+      "type": "number",
+      "description": "\u05e1\u05da \u05d4\u05db\u05dc \u05e9\u05dc\u05d9\u05dc\u05d9\u05d5\u05ea"
+    },
+    "total_r1": {
+      "type": "number",
+      "description": "\u05e1\u05da \u05d4\u05db\u05dc R1"
+    },
+    "total_r2": {
+      "type": "number",
+      "description": "\u05e1\u05da \u05d4\u05db\u05dc R2"
+    },
+    "total_r3": {
+      "type": "number",
+      "description": "\u05e1\u05da \u05d4\u05db\u05dc R3"
+    },
+    "total_us": {
+      "type": "number",
+      "description": "\u05e1\u05da \u05d4\u05db\u05dc US"
+    },
+    "total_pathology_flags": {
+      "type": "number",
+      "description": "\u05e1\u05da \u05d4\u05db\u05dc \u05d3\u05d2\u05dc\u05d9\u05dd \u05e4\u05ea\u05d5\u05dc\u05d5\u05d2\u05d9\u05d9\u05dd"
+    },
+    "gap_count": {
+      "type": "number",
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05e4\u05e2\u05e8\u05d9\u05dd \u05d1\u05d9\u05df \u05e7\u05d8\u05d2\u05d5\u05e8\u05d9\u05d5\u05ea"
+    },
+    "gap_details": {
+      "type": "string",
+      "description": "\u05e4\u05e8\u05d8\u05d9 \u05d4\u05e4\u05e2\u05e8\u05d9\u05dd (JSON)"
+    },
+    "base_score": {
+      "type": "number",
+      "description": "\u05e6\u05d9\u05d5\u05df \u05d1\u05e1\u05d9\u05e1"
+    },
+    "r1_deduction": {
+      "type": "number",
+      "description": "\u05d4\u05e4\u05d7\u05ea\u05d4 \u05d1\u05d2\u05d9\u05df R1"
+    },
+    "r2_deduction": {
+      "type": "number",
+      "description": "\u05d4\u05e4\u05d7\u05ea\u05d4 \u05d1\u05d2\u05d9\u05df R2"
+    },
+    "gap_deduction": {
+      "type": "number",
+      "description": "\u05d4\u05e4\u05d7\u05ea\u05d4 \u05d1\u05d2\u05d9\u05df \u05e4\u05e2\u05e8\u05d9\u05dd \u05d1\u05d9\u05df \u05e7\u05d8\u05d2\u05d5\u05e8\u05d9\u05d5\u05ea"
+    },
+    "pathology_deduction": {
+      "type": "number",
+      "description": "\u05d4\u05e4\u05d7\u05ea\u05d4 \u05d1\u05d2\u05d9\u05df \u05e4\u05ea\u05d5\u05dc\u05d5\u05d2\u05d9\u05d4"
+    },
+    "total_deduction": {
+      "type": "number",
+      "description": "\u05e1\u05da \u05d4\u05db\u05dc \u05d4\u05e4\u05d7\u05ea\u05d5\u05ea"
+    },
+    "final_score": {
+      "type": "number",
+      "description": "\u05d4\u05e6\u05d9\u05d5\u05df \u05d4\u05e1\u05d5\u05e4\u05d9"
+    },
+    "missing_item_numbers": {
+      "type": "string",
+      "description": "\u05de\u05e1\u05e4\u05e8\u05d9 \u05e4\u05e8\u05d9\u05d8\u05d9\u05dd \u05d7\u05e1\u05e8\u05d9 \u05e6\u05d9\u05d5\u05df (JSON)"
+    },
+    "unresolved_us_item_numbers": {
+      "type": "string",
+      "description": "\u05de\u05e1\u05e4\u05e8\u05d9 \u05e4\u05e8\u05d9\u05d8\u05d9 US \u05e9\u05d8\u05e8\u05dd \u05d4\u05d5\u05db\u05e8\u05e2\u05d5 (JSON)"
+    },
+    "source_item_results": {
+      "type": "string",
+      "description": "\u05de\u05e7\u05d5\u05e8 \u05db\u05dc \u05e6\u05d9\u05d5\u05df \u05e4\u05e8\u05d9\u05d8 (JSON)"
+    },
+    "created_by": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05de\u05e9\u05ea\u05de\u05e9 \u05e9\u05d9\u05e6\u05e8 \u05d0\u05ea \u05d4\u05ea\u05e6\u05dc\u05d5\u05dd"
+    }
+  },
+  "required": [
+    "assessment_id",
+    "calculation_version",
+    "calculation_status",
+    "source_timestamp"
+  ]
+}

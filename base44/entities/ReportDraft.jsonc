@@ -1,0 +1,99 @@
+{
+  "name": "ReportDraft",
+  "type": "object",
+  "properties": {
+    "assessment_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05d4\u05e2\u05e8\u05db\u05d4"
+    },
+    "version_number": {
+      "type": "number",
+      "description": "\u05de\u05e1\u05e4\u05e8 \u05d2\u05e8\u05e1\u05d4"
+    },
+    "opening_caution_text": {
+      "type": "string",
+      "description": "\u05e4\u05ea\u05d9\u05d7\u05d4 \u05d5\u05d6\u05d4\u05d9\u05e8\u05d5\u05ea \u05e4\u05e8\u05e9\u05e0\u05d9\u05ea \u2014 \u05d8\u05e7\u05e1\u05d8"
+    },
+    "quantitative_summary_text": {
+      "type": "string",
+      "description": "\u05e1\u05d9\u05db\u05d5\u05dd \u05e4\u05e8\u05d5\u05e4\u05d9\u05dc \u05db\u05de\u05d5\u05ea\u05d9 \u2014 \u05d8\u05e7\u05e1\u05d8"
+    },
+    "category_profile_text": {
+      "type": "string",
+      "description": "\u05e4\u05e8\u05d5\u05e4\u05d9\u05dc \u05e7\u05d8\u05d2\u05d5\u05e8\u05d9\u05d0\u05dc\u05d9 \u2014 \u05d8\u05e7\u05e1\u05d8"
+    },
+    "thematic_summary_text": {
+      "type": "string",
+      "description": "\u05e1\u05d9\u05db\u05d5\u05dd \u05de\u05de\u05e6\u05d0\u05d9\u05dd \u05ea\u05de\u05d8\u05d9\u05d9\u05dd \u2014 \u05d8\u05e7\u05e1\u05d8"
+    },
+    "integrative_summary_text": {
+      "type": "string",
+      "description": "\u05e4\u05e1\u05e7\u05d4 \u05d0\u05d9\u05e0\u05d8\u05d2\u05e8\u05d8\u05d9\u05d1\u05d9\u05ea \u2014 \u05d8\u05e7\u05e1\u05d8"
+    },
+    "limitations_text": {
+      "type": "string",
+      "description": "\u05de\u05d2\u05d1\u05dc\u05d5\u05ea \u2014 \u05d8\u05e7\u05e1\u05d8"
+    },
+    "approved_theme_ids": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05ea\u05de\u05d5\u05ea \u05e9\u05d0\u05d5\u05e9\u05e8\u05d5 (JSON array)"
+    },
+    "draft_status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "under_review",
+        "final"
+      ],
+      "default": "draft",
+      "description": "\u05e1\u05d8\u05d8\u05d5\u05e1 \u05d8\u05d9\u05d5\u05d8\u05ea \u05d4\u05d3\u05d5\u05d7"
+    },
+    "quantitative_summary": {
+      "type": "string",
+      "description": "\u05e1\u05d9\u05db\u05d5\u05dd \u05e4\u05e8\u05d5\u05e4\u05d9\u05dc \u05db\u05de\u05d5\u05ea\u05d9 (\u05e9\u05d3\u05d4 \u05d9\u05e9\u05df)"
+    },
+    "thematic_summary": {
+      "type": "string",
+      "description": "\u05e1\u05d9\u05db\u05d5\u05dd \u05de\u05de\u05e6\u05d0\u05d9\u05dd \u05ea\u05de\u05d8\u05d9\u05d9\u05dd (\u05e9\u05d3\u05d4 \u05d9\u05e9\u05df)"
+    },
+    "strengths_text": {
+      "type": "string",
+      "description": "\u05db\u05d5\u05d7\u05d5\u05ea \u05d5\u05de\u05e9\u05d0\u05d1\u05d9\u05dd (\u05e9\u05d3\u05d4 \u05d9\u05e9\u05df)"
+    },
+    "difficulty_areas_text": {
+      "type": "string",
+      "description": "\u05ea\u05d7\u05d5\u05de\u05d9\u05dd \u05d4\u05d3\u05d5\u05e8\u05e9\u05d9\u05dd \u05d1\u05d3\u05d9\u05e7\u05d4 (\u05e9\u05d3\u05d4 \u05d9\u05e9\u05df)"
+    },
+    "final_summary": {
+      "type": "string",
+      "description": "\u05e1\u05d9\u05db\u05d5\u05dd \u05de\u05e7\u05e6\u05d5\u05e2\u05d9 \u05de\u05e9\u05d5\u05dc\u05d1 (\u05e9\u05d3\u05d4 \u05d9\u05e9\u05df)"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Draft",
+        "UnderReview",
+        "Approved"
+      ],
+      "default": "Draft",
+      "description": "\u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05d3\u05d5\u05d7 (\u05e9\u05d3\u05d4 \u05d9\u05e9\u05df)"
+    },
+    "approved_by": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05de\u05d0\u05e9\u05e8"
+    },
+    "approved_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "\u05ea\u05d0\u05e8\u05d9\u05da \u05d0\u05d9\u05e9\u05d5\u05e8"
+    },
+    "audit_notes": {
+      "type": "string",
+      "description": "\u05d4\u05e2\u05e8\u05d5\u05ea \u05d1\u05d9\u05e7\u05d5\u05e8\u05ea"
+    }
+  },
+  "required": [
+    "assessment_id",
+    "version_number"
+  ]
+}

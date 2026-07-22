@@ -1,0 +1,85 @@
+{
+  "name": "ReportGenerationRun",
+  "type": "object",
+  "properties": {
+    "assessment_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05d4\u05e2\u05e8\u05db\u05d4"
+    },
+    "started_by_user_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05de\u05e9\u05ea\u05de\u05e9 \u05e9\u05d4\u05ea\u05d7\u05d9\u05dc \u05d0\u05ea \u05d4\u05d4\u05e8\u05e6\u05d4"
+    },
+    "execution_mode": {
+      "type": "string",
+      "enum": [
+        "AIAssisted",
+        "Manual",
+        "Mixed"
+      ],
+      "default": "Manual",
+      "description": "\u05de\u05e6\u05d1 \u05d1\u05d9\u05e6\u05d5\u05e2"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "Planned",
+        "Running",
+        "Completed",
+        "Failed",
+        "IntegrationUnavailable",
+        "Cancelled"
+      ],
+      "default": "Planned",
+      "description": "\u05e1\u05d8\u05d8\u05d5\u05e1 \u05d4\u05d4\u05e8\u05e6\u05d4"
+    },
+    "started_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "\u05d6\u05de\u05df \u05d4\u05ea\u05d7\u05dc\u05d4"
+    },
+    "completed_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "\u05d6\u05de\u05df \u05e1\u05d9\u05d5\u05dd"
+    },
+    "source_snapshot_reference": {
+      "type": "string",
+      "description": "\u05d4\u05e4\u05e0\u05d9\u05d4 \u05dc\u05de\u05e6\u05d1 \u05d4\u05de\u05e7\u05d5\u05e8 \u05d4\u05de\u05d0\u05d5\u05e9\u05e8"
+    },
+    "prompt_version": {
+      "type": "string",
+      "description": "\u05d2\u05e8\u05e1\u05ea \u05d4\u05e4\u05e8\u05d5\u05de\u05e4\u05d8"
+    },
+    "model_name": {
+      "type": "string",
+      "description": "\u05e9\u05dd \u05d4\u05de\u05d5\u05d3\u05dc"
+    },
+    "knowledge_base_version": {
+      "type": "string",
+      "description": "\u05d2\u05e8\u05e1\u05ea \u05d1\u05e1\u05d9\u05e1 \u05d4\u05d9\u05d3\u05e2"
+    },
+    "failure_type": {
+      "type": "string",
+      "enum": [
+        "None",
+        "QuotaExceeded",
+        "IntegrationUnavailable",
+        "Timeout",
+        "InvalidModelOutput",
+        "AuthenticationFailure",
+        "UnknownTechnicalFailure"
+      ],
+      "default": "None",
+      "description": "\u05e1\u05d5\u05d2 \u05d4\u05db\u05e9\u05dc"
+    },
+    "failure_summary": {
+      "type": "string",
+      "description": "\u05ea\u05e7\u05e6\u05d9\u05e8 \u05d4\u05db\u05e9\u05dc"
+    }
+  },
+  "required": [
+    "assessment_id",
+    "started_by_user_id"
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "name": "ThematicFinding",
+  "type": "object",
+  "properties": {
+    "assessment_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05d4\u05e2\u05e8\u05db\u05d4"
+    },
+    "theme_scope": {
+      "type": "string",
+      "enum": [
+        "category_specific",
+        "cross_category"
+      ],
+      "description": "\u05d4\u05d9\u05e7\u05e3 \u05d4\u05ea\u05de\u05d4"
+    },
+    "category_number": {
+      "type": "string",
+      "enum": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "CrossCategory"
+      ],
+      "description": "\u05e7\u05d8\u05d2\u05d5\u05e8\u05d9\u05d4 \u05ea\u05de\u05d8\u05d9\u05ea"
+    },
+    "theme_title": {
+      "type": "string",
+      "description": "\u05db\u05d5\u05ea\u05e8\u05ea \u05d4\u05ea\u05de\u05d4"
+    },
+    "textual_observation": {
+      "type": "string",
+      "description": "\u05ea\u05e6\u05e4\u05d9\u05ea \u05d8\u05e7\u05e1\u05d8\u05d5\u05d0\u05dc\u05d9\u05ea \u05d9\u05e9\u05d9\u05e8\u05d4"
+    },
+    "theme_interpretation": {
+      "type": "string",
+      "description": "\u05e4\u05e8\u05e9\u05e0\u05d5\u05ea \u05ea\u05de\u05d8\u05d9\u05ea \u05de\u05e7\u05e6\u05d5\u05e2\u05d9\u05ea \u05d6\u05d4\u05d9\u05e8\u05d4"
+    },
+    "integrative_hypothesis": {
+      "type": "string",
+      "description": "\u05d4\u05e9\u05e2\u05e8\u05d4 \u05d0\u05d9\u05e0\u05d8\u05d2\u05e8\u05d8\u05d9\u05d1\u05d9\u05ea \u05d6\u05d4\u05d9\u05e8\u05d4"
+    },
+    "supporting_item_numbers": {
+      "type": "string",
+      "description": "\u05de\u05e1\u05e4\u05e8\u05d9 \u05e4\u05e8\u05d9\u05d8\u05d9\u05dd \u05ea\u05d5\u05de\u05db\u05d9\u05dd (JSON array)"
+    },
+    "contradicting_item_numbers": {
+      "type": "string",
+      "description": "\u05de\u05e1\u05e4\u05e8\u05d9 \u05e4\u05e8\u05d9\u05d8\u05d9\u05dd \u05e1\u05d5\u05ea\u05e8\u05d9\u05dd (JSON array)"
+    },
+    "relevant_observation_notes": {
+      "type": "string",
+      "description": "\u05d4\u05e2\u05e8\u05d5\u05ea \u05ea\u05e6\u05e4\u05d9\u05ea \u05e8\u05dc\u05d5\u05d5\u05e0\u05d8\u05d9\u05d5\u05ea"
+    },
+    "performance_features": {
+      "type": "string",
+      "description": "\u05de\u05d0\u05e4\u05d9\u05d9\u05e0\u05d9 \u05d1\u05d9\u05e6\u05d5\u05e2 (JSON)"
+    },
+    "confidence": {
+      "type": "string",
+      "enum": [
+        "High",
+        "Medium",
+        "Low"
+      ],
+      "default": "Medium",
+      "description": "\u05e8\u05de\u05ea \u05d1\u05d9\u05d8\u05d7\u05d5\u05df"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending_review",
+        "approved",
+        "edited",
+        "rejected",
+        "manually_added"
+      ],
+      "default": "pending_review",
+      "description": "\u05e1\u05d8\u05d8\u05d5\u05e1 \u05d0\u05d9\u05e9\u05d5\u05e8 \u05d4\u05ea\u05de\u05d4"
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "ai_suggested",
+        "human_added",
+        "human_edited"
+      ],
+      "default": "ai_suggested",
+      "description": "\u05de\u05e7\u05d5\u05e8 \u05d4\u05ea\u05de\u05d4"
+    },
+    "evaluator_notes": {
+      "type": "string",
+      "description": "\u05d4\u05e2\u05e8\u05d5\u05ea \u05d4\u05de\u05e2\u05e8\u05d9\u05da"
+    },
+    "approved_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "\u05d6\u05de\u05df \u05d0\u05d9\u05e9\u05d5\u05e8"
+    },
+    "approved_by": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05de\u05d0\u05e9\u05e8"
+    },
+    "theme_name": {
+      "type": "string",
+      "description": "\u05e9\u05dd \u05d4\u05ea\u05de\u05d4 (\u05e9\u05d3\u05d4 \u05d9\u05e9\u05df)"
+    },
+    "observation_text": {
+      "type": "string",
+      "description": "\u05ea\u05e6\u05e4\u05d9\u05ea \u05de\u05d1\u05d5\u05e1\u05e1\u05ea \u05d8\u05e7\u05e1\u05d8 (\u05e9\u05d3\u05d4 \u05d9\u05e9\u05df)"
+    },
+    "professional_hypothesis": {
+      "type": "string",
+      "description": "\u05d4\u05e9\u05e2\u05e8\u05d4 \u05de\u05e7\u05e6\u05d5\u05e2\u05d9\u05ea (\u05e9\u05d3\u05d4 \u05d9\u05e9\u05df)"
+    },
+    "alternative_explanation": {
+      "type": "string",
+      "description": "\u05d4\u05e1\u05d1\u05e8 \u05d7\u05dc\u05d5\u05e4\u05d9 (\u05e9\u05d3\u05d4 \u05d9\u05e9\u05df)"
+    },
+    "counterevidence_item_numbers": {
+      "type": "string",
+      "description": "\u05de\u05e1\u05e4\u05e8\u05d9 \u05e4\u05e8\u05d9\u05d8\u05d9\u05dd \u05e0\u05d5\u05d2\u05d3\u05d9\u05dd (\u05e9\u05d3\u05d4 \u05d9\u05e9\u05df)"
+    },
+    "source_type": {
+      "type": "string",
+      "enum": [
+        "Human",
+        "AIProposal",
+        "ProfessionalManual"
+      ],
+      "default": "Human",
+      "description": "\u05de\u05e7\u05d5\u05e8 \u05d4\u05ea\u05de\u05d4 (\u05e9\u05d3\u05d4 \u05d9\u05e9\u05df)"
+    },
+    "review_status": {
+      "type": "string",
+      "enum": [
+        "Draft",
+        "Approved",
+        "Edited",
+        "Rejected",
+        "Merged",
+        "Split",
+        "ManuallyAdded"
+      ],
+      "default": "Draft",
+      "description": "\u05e1\u05d8\u05d8\u05d5\u05e1 \u05d1\u05e7\u05e8\u05d4 (\u05e9\u05d3\u05d4 \u05d9\u05e9\u05df)"
+    },
+    "final_observation_text": {
+      "type": "string",
+      "description": "\u05ea\u05e6\u05e4\u05d9\u05ea \u05e1\u05d5\u05e4\u05d9\u05ea (\u05e9\u05d3\u05d4 \u05d9\u05e9\u05df)"
+    },
+    "final_theme_text": {
+      "type": "string",
+      "description": "\u05ea\u05de\u05d4 \u05e1\u05d5\u05e4\u05d9\u05ea (\u05e9\u05d3\u05d4 \u05d9\u05e9\u05df)"
+    },
+    "final_integrative_hypothesis": {
+      "type": "string",
+      "description": "\u05d4\u05e9\u05e2\u05e8\u05d4 \u05d0\u05d9\u05e0\u05d8\u05d2\u05e8\u05d8\u05d9\u05d1\u05d9\u05ea \u05e1\u05d5\u05e4\u05d9\u05ea (\u05e9\u05d3\u05d4 \u05d9\u05e9\u05df)"
+    },
+    "final_confidence": {
+      "type": "string",
+      "enum": [
+        "High",
+        "Medium",
+        "Low"
+      ],
+      "description": "\u05e8\u05de\u05ea \u05d1\u05d9\u05d8\u05d7\u05d5\u05df \u05e1\u05d5\u05e4\u05d9\u05ea (\u05e9\u05d3\u05d4 \u05d9\u05e9\u05df)"
+    },
+    "professional_reason": {
+      "type": "string",
+      "description": "\u05e0\u05d9\u05de\u05d5\u05e7 \u05de\u05e7\u05e6\u05d5\u05e2\u05d9 (\u05e9\u05d3\u05d4 \u05d9\u05e9\u05df)"
+    },
+    "reviewed_by_user_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05de\u05e2\u05e8\u05d9\u05da (\u05e9\u05d3\u05d4 \u05d9\u05e9\u05df)"
+    },
+    "reviewed_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "\u05d6\u05de\u05df \u05d4\u05d1\u05e7\u05e8\u05d4 (\u05e9\u05d3\u05d4 \u05d9\u05e9\u05df)"
+    },
+    "audit_notes": {
+      "type": "string",
+      "description": "\u05d4\u05e2\u05e8\u05d5\u05ea \u05d1\u05d9\u05e7\u05d5\u05e8\u05ea (\u05e9\u05d3\u05d4 \u05d9\u05e9\u05df)"
+    },
+    "initial_thematic_proposal_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05d4\u05e6\u05e2\u05d4 \u05d4\u05e8\u05d0\u05e9\u05d5\u05e0\u05d9\u05ea (\u05e9\u05d3\u05d4 \u05d9\u05e9\u05df)"
+    },
+    "thematic_analysis_run_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05d4\u05e8\u05e6\u05d4 (\u05e9\u05d3\u05d4 \u05d9\u05e9\u05df)"
+    },
+    "merged_proposal_ids": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d9 \u05d4\u05e6\u05e2\u05d5\u05ea \u05d1\u05de\u05d9\u05d6\u05d5\u05d2 (\u05e9\u05d3\u05d4 \u05d9\u05e9\u05df)"
+    },
+    "split_from_proposal_id": {
+      "type": "string",
+      "description": "\u05de\u05d6\u05d4\u05d4 \u05d4\u05d4\u05e6\u05e2\u05d4 \u05d1\u05e4\u05d9\u05e6\u05d5\u05dc (\u05e9\u05d3\u05d4 \u05d9\u05e9\u05df)"
+    },
+    "theme_text": {
+      "type": "string",
+      "description": "\u05ea\u05de\u05d4: \u05d3\u05e4\u05d5\u05e1 \u05d4\u05de\u05d7\u05d1\u05e8 \u05ea\u05e6\u05e4\u05d9\u05d5\u05ea (\u05e9\u05d3\u05d4 \u05d9\u05e9\u05df)"
+    }
+  },
+  "required": [
+    "assessment_id",
+    "category_number",
+    "theme_name",
+    "observation_text"
+  ]
+}
